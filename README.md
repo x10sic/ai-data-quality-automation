@@ -71,25 +71,6 @@ SQLite fallback loads the data and the rule-based GenAI fallback writes a
 readable report. Add a Neon `DATABASE_URL` to load to Postgres, and a
 Gemini key to get an LLM-written summary.
 
-## Results
-
-- Rows in: 2,547 (customers 412, orders 1,225, payments 910)
-- Rows clean: 2,156 (84.6%) — customers 374, orders 1,034, payments 748; 391 rejected, each kept with a reason
-- Quality scores: customers 97.6/100, orders 95.9/100, payments 95.4/100
-- Anomalies: 186 (64 high, 80 medium, 42 low) — top types orphan_order 44, duplicate_key 42, orphan_customer 36
-- Clean order revenue: ₹3,63,24,894; revenue in rejected order rows: ~₹31,87,387
-
-## What each target role sees in this project
-
-- **Data Analyst** — data-quality scoring, cleaning with audit trail
-  (rejected rows kept with reasons), Power BI + Streamlit dashboards.
-- **Data Engineer** — multi-source ingestion, Postgres/SQLite loading,
-  Docker, GitHub Actions scheduling, reproducible seeded data.
-- **Data Analyst with GenAI** — LLM layer that turns anomaly tables into
-  a plain-English stakeholder report, with provider fallback.
-- **AI & Workflow Automation** — the whole run is automated end-to-end:
-  scheduled run, report packaging, email/Telegram-ready delivery.
-
 ## Project structure
 
 ```
@@ -126,4 +107,4 @@ Live dashboard: https://ai-data-quality-automation-5bnwbewksfggo5prc3afgw.stream
 
 ![GenAI summary — daily report](screenshots/genai-summary.png)
 
-- [ ] Power BI dashboard (see `powerbi/DASHBOARD_GUIDE.md`)
+- [ ] Power BI dashboard
