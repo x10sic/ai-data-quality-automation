@@ -1,0 +1,4 @@
+source,rows_in,rows_clean,overall,dq_completeness,dq_uniqueness,dq_validity,dq_consistency,dq_timeliness,issue_missing_required_values,issue_duplicate_keys,issue_invalid_values,issue_orphan_references,issue_unparseable_dates,issue_future_dates
+customers,412,374,97.6,98.5,97.1,96.6,100.0,95.9,30,12,14,0,12,5
+orders,1225,1034,95.9,99.5,98.0,92.6,96.8,92.8,37,25,91,39,59,29
+payments,910,748,95.4,98.8,98.9,92.2,94.6,92.7,53,10,71,49,52,14
