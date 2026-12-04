@@ -16,7 +16,7 @@ flowchart LR
     B --> C["validate.py<br/>completeness · uniqueness<br/>validity · consistency · timeliness"]
     C --> D["transform.py<br/>dedupe · fix dates ·<br/>reject with reason"]
     D --> E["detect_anomalies.py<br/>rules + z-score / IQR"]
-    D --> F["load.py<br/>Postgres (Docker)<br/>or SQLite fallback"]
+    D --> F["load.py<br/>Neon Postgres<br/>or SQLite fallback"]
     C & E --> G["genai_report.py<br/>Gemini → Ollama →<br/>rule-based fallback"]
     G --> H["automate.py<br/>daily report · email /<br/>Telegram-ready"]
     D & E & G --> I["Streamlit dashboard<br/>app.py + Power BI guide"]
@@ -30,7 +30,7 @@ flowchart LR
 | Score data quality (5 dimensions) | `src/validate.py` | `dq_scores.csv` — score per source |
 | Clean, keep rejected rows with a reason | `src/transform.py` | `*_clean.csv`, `*_rejected.csv` |
 | Detect anomalies (rules + z-score/IQR) | `src/detect_anomalies.py` | `anomalies.csv` |
-| Load to Postgres / SQLite | `src/load.py` | `autodq` DB / `autodq.db` |
+| Load to Postgres / SQLite | `src/load.py` | Neon `neondb` DB / `autodq.db` |
 | Explain anomalies in plain English | `src/genai_report.py` | `daily_report.md` |
 | Schedule + send the report | `src/automate.py`, `.github/workflows/daily-run.yml` | `reports/daily_report_YYYY-MM-DD.md` |
 | Visualise | `app.py`, `powerbi/DASHBOARD_GUIDE.md` | Streamlit + Power BI dashboards |
@@ -41,17 +41,23 @@ flowchart LR
 |---|---|
 | Language | Python 3.12, type hints where sensible |
 | Data | pandas, NumPy |
-| Database | Postgres 16 (Docker) with SQLite fallback — zero setup to demo |
+| Database | Neon Postgres 18 (free, Singapore) with SQLite fallback — zero setup to demo |
 | GenAI | Gemini free tier (`GOOGLE_API_KEY`) → Ollama → rule-based fallback (no key needed) |
 | Dashboard | Streamlit, Power BI |
 | Automation | GitHub Actions (daily 09:00 IST), SMTP / Telegram-ready |
 | Infra | Docker, docker-compose |
 
+## Live deployment
+
+- **Repo:** https://github.com/x10sic/ai-data-quality-automation — all 33 files live, including `.github/workflows/daily-run.yml` (added 4 Dec 2026)
+- **Database:** Neon Postgres 18, project `autodq` (Singapore, free plan, database `neondb`) — auto-suspends after 5 min idle, wakes on query, no manual restore
+- **Daily run:** GitHub Actions, 09:00 IST daily, loads clean tables + scores + anomalies into Neon. Secrets: `DATABASE_URL` (set 4 Dec 2026), `GOOGLE_API_KEY` (optional — without it the report uses the rule-based fallback)
+- **Local Neon test:** set `DATABASE_URL=<Neon connection string>` in `.env`, then `python src/pipeline.py` — it will print `load: ... -> postgres (DATABASE_URL)` instead of SQLite. See `NEON_SETUP.md` for the full steps.
+
 ## Quickstart
 
 ```bash
-cp .env.example .env          # optional: add GOOGLE_API_KEY for Gemini
-docker compose up -d db       # Postgres (skip this — SQLite fallback works)
+cp .env.example .env          # optional: DATABASE_URL (Neon) + GOOGLE_API_KEY (Gemini)
 pip install -r requirements.txt
 python src/pipeline.py        # generate → validate → clean → detect → load → report
 streamlit run app.py          # dashboard at http://localhost:8501
@@ -59,7 +65,10 @@ streamlit run app.py          # dashboard at http://localhost:8501
 
 With no `.env` and no Postgres, the pipeline still runs end-to-end: the
 SQLite fallback loads the data and the rule-based GenAI fallback writes a
-readable report. Add a free Gemini key to get an LLM-written summary.
+readable report. Add a Neon `DATABASE_URL` to load to Postgres, and a free
+Gemini key to get an LLM-written summary. (Docker Postgres in
+`docker-compose.yml` is still there as an alternative, but Neon is the
+live database now.)
 
 ## Verified run (4 Dec 2026, local, SQLite fallback, no API key)
 
@@ -115,6 +124,31 @@ ai-data-quality-automation/
 
 ## TODO (for Abhishek)
 
-- [ ] Add a free Gemini API key to `.env` and re-run for an LLM-written report
+- [x] Push to GitHub as a public repo under your account (`x10sic/ai-data-quality-automation`) — all 33 files live, 4 Dec 2026
+- [x] Add `.github/workflows/daily-run.yml` (daily 09:00 IST run) — added by you via web UI, 4 Dec 2026
+- [x] Set up Neon Postgres and add `DATABASE_URL` as a GitHub Secret — done 4 Dec 2026
+- [ ] Add a free Gemini API key as GitHub Secret `GOOGLE_API_KEY` (and to `.env` locally) and re-run for an LLM-written report — see "Free LLM options" below
 - [ ] Screenshot the Streamlit + Power BI dashboards and add them above
-- [ ] Push to GitHub as a public repo under your account (`x10sic/ai-data-quality-automation`) and link it from the resume/LinkedIn
+- [ ] Deploy the Streamlit dashboard (Streamlit Community Cloud, free) and link it here
+- [ ] Link this repo from the resume/LinkedIn under Personal Projects
+
+## Free LLM options
+
+AutoDQ's GenAI layer (`src/genai_report.py`) currently supports Gemini →
+Ollama → rule-based fallback. For the daily GitHub run, only a hosted key
+works — Ollama is local-only, so it can't run in GitHub Actions.
+
+- **Gemini (recommended)** — free tier in Google AI Studio, generous limits,
+  model `gemini-2.0-flash` already set in `src/config.py`. Add as GitHub
+  Secret `GOOGLE_API_KEY`. No code change needed.
+- **Groq (free tier)** — very fast, free models like Llama 3.3 70B, but
+  needs a small code change in `genai_report.py` to add a Groq provider.
+- **OpenRouter (free models)** — some models are free, but needs a code
+  change and free-model availability changes often.
+- **Hugging Face Inference (free)** — free tier, but needs a code change
+  and is slower / rate-limited.
+- **Ollama (local only)** — free, runs on your laptop with `llama3.1`,
+  already supported. Good for local runs, not for the daily GitHub run.
+
+Short answer: **stick with Gemini free** — it's the only one that works
+with zero code changes, and it's what the workflow already expects.
