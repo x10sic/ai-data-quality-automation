@@ -7,6 +7,9 @@ report — with a Streamlit dashboard and a Power BI guide.
 
 > **All data is 100% synthetic** (seeded, reproducible). No real people,
 > no client data, no employer names.
+>
+> **Live dashboard:** https://ai-data-quality-automation-5bnwbewksfggo5prc3afgw.streamlit.app/
+> **Repo:** https://github.com/x10sic/ai-data-quality-automation
 
 ## Architecture
 
@@ -50,8 +53,9 @@ flowchart LR
 ## Live deployment
 
 - **Repo:** https://github.com/x10sic/ai-data-quality-automation — all 33 files live, including `.github/workflows/daily-run.yml` (added 4 Dec 2026)
+- **Dashboard:** https://ai-data-quality-automation-5bnwbewksfggo5prc3afgw.streamlit.app/ (Streamlit Community Cloud, free) — deployed 4 Dec 2026
 - **Database:** Neon Postgres 18, project `autodq` (Singapore, free plan, database `neondb`) — auto-suspends after 5 min idle, wakes on query, no manual restore
-- **Daily run:** GitHub Actions, 09:00 IST daily, loads clean tables + scores + anomalies into Neon. Secrets: `DATABASE_URL` (set 4 Dec 2026), `GOOGLE_API_KEY` (optional — without it the report uses the rule-based fallback)
+- **Daily run:** GitHub Actions, 09:00 IST daily, loads clean tables + scores + anomalies into Neon. Secrets: `DATABASE_URL` (set 4 Dec 2026), `GOOGLE_API_KEY` (set 4 Dec 2026). First manual run #1 succeeded 4 Dec 2026 in 7m 51s.
 - **Local Neon test:** set `DATABASE_URL=<Neon connection string>` in `.env`, then `python src/pipeline.py` — it will print `load: ... -> postgres (DATABASE_URL)` instead of SQLite. See `NEON_SETUP.md` for the full steps.
 
 ## Quickstart
@@ -79,6 +83,16 @@ live database now.)
 - Clean order revenue: ₹3,63,24,894; revenue in rejected order rows: ~₹31,87,387
 - GenAI provider: rule-based fallback (no key); report at `data/processed/daily_report.md`
 - Load: SQLite `data/processed/autodq.db` (5 tables); Postgres via `docker compose up -d db` was not tested here (Docker not installed on this machine)
+
+### GitHub run #1 (4 Dec 2026, 7m 51s, succeeded)
+
+Same pipeline, run on GitHub Actions with `DATABASE_URL` + `GOOGLE_API_KEY`
+secrets — loads to Neon Postgres and writes an LLM report (artifact
+`autodq-outputs.zip`). Note: the dashboard still shows the rule-based
+report, because it reads the committed `data/processed/daily_report.md`,
+which was generated locally without a key. The GitHub run's LLM report
+lives only in the run artifact until the committed report is regenerated
+with a key — see TODO below.
 
 ## What each target role sees in this project
 
@@ -109,6 +123,7 @@ ai-data-quality-automation/
 │   └── pipeline.py            # orchestrates everything
 ├── data/raw/                  # synthetic CSVs (committed, seeded)
 ├── data/processed/            # clean/rejected/scores/anomalies/report
+├── screenshots/               # live Streamlit dashboard screenshots
 ├── powerbi/DASHBOARD_GUIDE.md
 ├── .github/workflows/daily-run.yml
 ├── docker-compose.yml  Dockerfile  requirements.txt
@@ -118,8 +133,14 @@ ai-data-quality-automation/
 
 ## Screenshots
 
-<!-- TODO -->
-- [ ] Streamlit dashboard (KPIs + anomaly table + GenAI summary)
+Live dashboard: https://ai-data-quality-automation-5bnwbewksfggo5prc3afgw.streamlit.app/
+
+![Dashboard overview — 84.6% rows clean, 186 anomalies, ₹3,63,24,894 clean revenue](screenshots/dashboard-overview.png)
+
+![Anomalies — amount outliers vs median order ₹14,997, orphan customers](screenshots/anomalies.png)
+
+![GenAI summary — daily report (rule-based version shown; see note in Verified run)](screenshots/genai-summary.png)
+
 - [ ] Power BI dashboard (see `powerbi/DASHBOARD_GUIDE.md`)
 
 ## TODO (for Abhishek)
@@ -127,9 +148,11 @@ ai-data-quality-automation/
 - [x] Push to GitHub as a public repo under your account (`x10sic/ai-data-quality-automation`) — all 33 files live, 4 Dec 2026
 - [x] Add `.github/workflows/daily-run.yml` (daily 09:00 IST run) — added by you via web UI, 4 Dec 2026
 - [x] Set up Neon Postgres and add `DATABASE_URL` as a GitHub Secret — done 4 Dec 2026
-- [ ] Add a free Gemini API key as GitHub Secret `GOOGLE_API_KEY` (and to `.env` locally) and re-run for an LLM-written report — see "Free LLM options" below
-- [ ] Screenshot the Streamlit + Power BI dashboards and add them above
-- [ ] Deploy the Streamlit dashboard (Streamlit Community Cloud, free) and link it here
+- [x] Add a free Gemini API key as GitHub Secret `GOOGLE_API_KEY` — done 4 Dec 2026; run #1 succeeded with it
+- [x] Deploy the Streamlit dashboard (Streamlit Community Cloud, free) and link it here — done 4 Dec 2026
+- [x] Screenshot the Streamlit dashboard and add it above — done 4 Dec 2026
+- [ ] Get the LLM-written report into the dashboard: run `python src/pipeline.py` locally with `GOOGLE_API_KEY` in `.env`, then commit the regenerated `data/processed/daily_report.md` — the dashboard reads that committed file, not the GitHub artifact
+- [ ] Screenshot the Power BI dashboard and add it above
 - [ ] Link this repo from the resume/LinkedIn under Personal Projects
 
 ## Free LLM options
