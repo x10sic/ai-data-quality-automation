@@ -1,0 +1,32 @@
+name: AutoDQ daily run
+
+on:
+  schedule:
+    - cron: "30 3 * * *"  # 09:00 IST daily
+  workflow_dispatch:
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run pipeline
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+          LLM_PROVIDER: ${{ secrets.GOOGLE_API_KEY && 'gemini' || 'rule-based' }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python src/pipeline.py
+      - name: Upload outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: autodq-outputs
+          path: |
+            data/processed/dq_scores.csv
+            data/processed/anomalies.csv
+            data/processed/daily_report.md
+            reports/
