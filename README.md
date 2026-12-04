@@ -125,3 +125,5 @@ Live dashboard: https://ai-data-quality-automation-5bnwbewksfggo5prc3afgw.stream
 ![Anomalies — amount outliers vs median order ₹14,997, orphan customers](screenshots/anomalies.png)
 
 ![GenAI summary — daily report](screenshots/genai-summary.png)
+
+- [ ] Power BI dashboard (see `powerbi/DASHBOARD_GUIDE.md`)
