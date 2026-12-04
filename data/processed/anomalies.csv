@@ -1,0 +1,187 @@
+source,record_id,type,severity,detail
+orders,ORD-5044,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-5147,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-5201,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-5211,amount_outlier,high,"line_total ₹259,996 is far above the typical order (median ₹14,997)"
+orders,ORD-5254,amount_outlier,high,"line_total ₹259,996 is far above the typical order (median ₹14,997)"
+orders,ORD-5256,amount_outlier,high,"line_total ₹259,996 is far above the typical order (median ₹14,997)"
+orders,ORD-5315,amount_outlier,high,"line_total ₹259,996 is far above the typical order (median ₹14,997)"
+orders,ORD-5321,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-5352,amount_outlier,high,"line_total ₹259,996 is far above the typical order (median ₹14,997)"
+orders,ORD-5409,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-5420,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-5440,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-5496,amount_outlier,high,"line_total ₹259,996 is far above the typical order (median ₹14,997)"
+orders,ORD-5537,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-5579,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-5621,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-5632,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-5657,amount_outlier,high,"line_total ₹259,996 is far above the typical order (median ₹14,997)"
+orders,ORD-5700,amount_outlier,high,"line_total ₹259,996 is far above the typical order (median ₹14,997)"
+orders,ORD-5708,amount_outlier,high,"line_total ₹259,996 is far above the typical order (median ₹14,997)"
+orders,ORD-5737,amount_outlier,high,"line_total ₹259,996 is far above the typical order (median ₹14,997)"
+orders,ORD-5750,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-5776,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-5791,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-5855,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-5890,amount_outlier,high,"line_total ₹259,996 is far above the typical order (median ₹14,997)"
+orders,ORD-5946,amount_outlier,high,"line_total ₹259,996 is far above the typical order (median ₹14,997)"
+orders,ORD-5973,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-6009,amount_outlier,high,"line_total ₹259,996 is far above the typical order (median ₹14,997)"
+orders,ORD-6093,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-6106,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-6166,amount_outlier,high,"line_total ₹324,995 is far above the typical order (median ₹14,997)"
+orders,ORD-5005,orphan_customer,medium,customer_id C9413 has no matching customer record
+orders,ORD-5029,orphan_customer,medium,customer_id C9529 has no matching customer record
+orders,ORD-5070,orphan_customer,medium,customer_id C9161 has no matching customer record
+orders,ORD-5079,orphan_customer,medium,customer_id C9877 has no matching customer record
+orders,ORD-5217,orphan_customer,medium,customer_id C9949 has no matching customer record
+orders,ORD-5283,orphan_customer,medium,customer_id C9783 has no matching customer record
+orders,ORD-5312,orphan_customer,medium,customer_id C9046 has no matching customer record
+orders,ORD-5379,orphan_customer,medium,customer_id C9065 has no matching customer record
+orders,ORD-5390,orphan_customer,medium,customer_id C9342 has no matching customer record
+orders,ORD-5405,orphan_customer,medium,customer_id C9645 has no matching customer record
+orders,ORD-5462,orphan_customer,medium,customer_id C9829 has no matching customer record
+orders,ORD-5479,orphan_customer,medium,customer_id C9691 has no matching customer record
+orders,ORD-5490,orphan_customer,medium,customer_id C9810 has no matching customer record
+orders,ORD-5492,orphan_customer,medium,customer_id C9890 has no matching customer record
+orders,ORD-5513,orphan_customer,medium,customer_id C9891 has no matching customer record
+orders,ORD-5515,orphan_customer,medium,customer_id C9368 has no matching customer record
+orders,ORD-5540,orphan_customer,medium,customer_id C9457 has no matching customer record
+orders,ORD-5577,orphan_customer,medium,customer_id C9565 has no matching customer record
+orders,ORD-5617,orphan_customer,medium,customer_id C9288 has no matching customer record
+orders,ORD-5679,orphan_customer,medium,customer_id C9221 has no matching customer record
+orders,ORD-5693,orphan_customer,medium,customer_id C9361 has no matching customer record
+orders,ORD-5732,orphan_customer,medium,customer_id C9346 has no matching customer record
+orders,ORD-5795,orphan_customer,medium,customer_id C9760 has no matching customer record
+orders,ORD-5818,orphan_customer,medium,customer_id C9374 has no matching customer record
+orders,ORD-5847,orphan_customer,medium,customer_id C9981 has no matching customer record
+orders,ORD-5867,orphan_customer,medium,customer_id C9996 has no matching customer record
+orders,ORD-5902,orphan_customer,medium,customer_id C9962 has no matching customer record
+orders,ORD-5939,orphan_customer,medium,customer_id C9556 has no matching customer record
+orders,ORD-5967,orphan_customer,medium,customer_id C9249 has no matching customer record
+orders,ORD-5984,orphan_customer,medium,customer_id C9039 has no matching customer record
+orders,ORD-6026,orphan_customer,medium,customer_id C9912 has no matching customer record
+orders,ORD-6059,orphan_customer,medium,customer_id C9667 has no matching customer record
+orders,ORD-6094,orphan_customer,medium,customer_id C9123 has no matching customer record
+orders,ORD-6095,orphan_customer,medium,customer_id C9611 has no matching customer record
+orders,ORD-6157,orphan_customer,medium,customer_id C9413 has no matching customer record
+orders,ORD-6178,orphan_customer,medium,customer_id C9060 has no matching customer record
+payments,PAY-8003,orphan_order,medium,order_id ORD-94671 has no matching order record
+payments,PAY-8049,orphan_order,medium,order_id ORD-99817 has no matching order record
+payments,PAY-8095,orphan_order,medium,order_id ORD-91084 has no matching order record
+payments,PAY-8109,orphan_order,medium,order_id ORD-93750 has no matching order record
+payments,PAY-8147,orphan_order,medium,order_id ORD-92704 has no matching order record
+payments,PAY-8187,orphan_order,medium,order_id ORD-93259 has no matching order record
+payments,PAY-8197,orphan_order,medium,order_id ORD-97655 has no matching order record
+payments,PAY-8200,orphan_order,medium,order_id ORD-91156 has no matching order record
+payments,PAY-8205,orphan_order,medium,order_id ORD-95810 has no matching order record
+payments,PAY-8226,orphan_order,medium,order_id ORD-96165 has no matching order record
+payments,PAY-8239,orphan_order,medium,order_id ORD-97032 has no matching order record
+payments,PAY-8290,orphan_order,medium,order_id ORD-95070 has no matching order record
+payments,PAY-8333,orphan_order,medium,order_id ORD-99904 has no matching order record
+payments,PAY-8355,orphan_order,medium,order_id ORD-94933 has no matching order record
+payments,PAY-8365,orphan_order,medium,order_id ORD-91738 has no matching order record
+payments,PAY-8384,orphan_order,medium,order_id ORD-94002 has no matching order record
+payments,PAY-8431,orphan_order,medium,order_id ORD-96176 has no matching order record
+payments,PAY-8442,orphan_order,medium,order_id ORD-92754 has no matching order record
+payments,PAY-8448,orphan_order,medium,order_id ORD-91218 has no matching order record
+payments,PAY-8469,orphan_order,medium,order_id ORD-93343 has no matching order record
+payments,PAY-8502,orphan_order,medium,order_id ORD-91991 has no matching order record
+payments,PAY-8518,orphan_order,medium,order_id ORD-96960 has no matching order record
+payments,PAY-8530,orphan_order,medium,order_id ORD-95492 has no matching order record
+payments,PAY-8551,orphan_order,medium,order_id ORD-91512 has no matching order record
+payments,PAY-8563,orphan_order,medium,order_id ORD-96513 has no matching order record
+payments,PAY-8588,orphan_order,medium,order_id ORD-98388 has no matching order record
+payments,PAY-8593,orphan_order,medium,order_id ORD-97249 has no matching order record
+payments,PAY-8597,orphan_order,medium,order_id ORD-94938 has no matching order record
+payments,PAY-8621,orphan_order,medium,order_id ORD-92952 has no matching order record
+payments,PAY-8644,orphan_order,medium,order_id ORD-99356 has no matching order record
+payments,PAY-8669,orphan_order,medium,order_id ORD-92763 has no matching order record
+payments,PAY-8698,orphan_order,medium,order_id ORD-90785 has no matching order record
+payments,PAY-8718,orphan_order,medium,order_id ORD-91089 has no matching order record
+payments,PAY-8736,orphan_order,medium,order_id ORD-94670 has no matching order record
+payments,PAY-8756,orphan_order,medium,order_id ORD-94683 has no matching order record
+payments,PAY-8757,orphan_order,medium,order_id ORD-99192 has no matching order record
+payments,PAY-8803,orphan_order,medium,order_id ORD-94016 has no matching order record
+payments,PAY-8804,orphan_order,medium,order_id ORD-95452 has no matching order record
+payments,PAY-8813,orphan_order,medium,order_id ORD-98552 has no matching order record
+payments,PAY-8828,orphan_order,medium,order_id ORD-99603 has no matching order record
+payments,PAY-8830,orphan_order,medium,order_id ORD-98041 has no matching order record
+payments,PAY-8867,orphan_order,medium,order_id ORD-93025 has no matching order record
+payments,PAY-8887,orphan_order,medium,order_id ORD-90378 has no matching order record
+payments,PAY-8898,orphan_order,medium,order_id ORD-94635 has no matching order record
+customers,C1007,duplicate_key,low,customer_id C1007 appeared 2 times in the raw feed
+customers,C1024,duplicate_key,low,customer_id C1024 appeared 2 times in the raw feed
+customers,C1033,duplicate_key,low,customer_id C1033 appeared 2 times in the raw feed
+customers,C1058,duplicate_key,low,customer_id C1058 appeared 2 times in the raw feed
+customers,C1134,duplicate_key,low,customer_id C1134 appeared 2 times in the raw feed
+customers,C1161,duplicate_key,low,customer_id C1161 appeared 2 times in the raw feed
+customers,C1211,duplicate_key,low,customer_id C1211 appeared 2 times in the raw feed
+customers,C1226,duplicate_key,low,customer_id C1226 appeared 2 times in the raw feed
+customers,C1250,duplicate_key,low,customer_id C1250 appeared 2 times in the raw feed
+customers,C1336,duplicate_key,low,customer_id C1336 appeared 2 times in the raw feed
+customers,C1348,duplicate_key,low,customer_id C1348 appeared 2 times in the raw feed
+customers,C1361,duplicate_key,low,customer_id C1361 appeared 2 times in the raw feed
+orders,ORD-5008,duplicate_key,low,order_id ORD-5008 appeared 2 times in the raw feed
+orders,ORD-5016,duplicate_key,low,order_id ORD-5016 appeared 2 times in the raw feed
+orders,ORD-5036,duplicate_key,low,order_id ORD-5036 appeared 2 times in the raw feed
+orders,ORD-5067,duplicate_key,low,order_id ORD-5067 appeared 2 times in the raw feed
+orders,ORD-5175,duplicate_key,low,order_id ORD-5175 appeared 2 times in the raw feed
+orders,ORD-5197,duplicate_key,low,order_id ORD-5197 appeared 2 times in the raw feed
+orders,ORD-5239,duplicate_key,low,order_id ORD-5239 appeared 2 times in the raw feed
+orders,ORD-5246,duplicate_key,low,order_id ORD-5246 appeared 2 times in the raw feed
+orders,ORD-5275,duplicate_key,low,order_id ORD-5275 appeared 2 times in the raw feed
+orders,ORD-5279,duplicate_key,low,order_id ORD-5279 appeared 2 times in the raw feed
+orders,ORD-5646,duplicate_key,low,order_id ORD-5646 appeared 2 times in the raw feed
+orders,ORD-5650,duplicate_key,low,order_id ORD-5650 appeared 2 times in the raw feed
+orders,ORD-5694,duplicate_key,low,order_id ORD-5694 appeared 2 times in the raw feed
+orders,ORD-5698,duplicate_key,low,order_id ORD-5698 appeared 2 times in the raw feed
+orders,ORD-5728,duplicate_key,low,order_id ORD-5728 appeared 2 times in the raw feed
+orders,ORD-5763,duplicate_key,low,order_id ORD-5763 appeared 2 times in the raw feed
+orders,ORD-5852,duplicate_key,low,order_id ORD-5852 appeared 2 times in the raw feed
+orders,ORD-5950,duplicate_key,low,order_id ORD-5950 appeared 2 times in the raw feed
+orders,ORD-5970,duplicate_key,low,order_id ORD-5970 appeared 2 times in the raw feed
+orders,ORD-6013,duplicate_key,low,order_id ORD-6013 appeared 2 times in the raw feed
+payments,PAY-8062,duplicate_key,low,payment_id PAY-8062 appeared 2 times in the raw feed
+payments,PAY-8063,duplicate_key,low,payment_id PAY-8063 appeared 2 times in the raw feed
+payments,PAY-8077,duplicate_key,low,payment_id PAY-8077 appeared 2 times in the raw feed
+payments,PAY-8160,duplicate_key,low,payment_id PAY-8160 appeared 2 times in the raw feed
+payments,PAY-8203,duplicate_key,low,payment_id PAY-8203 appeared 2 times in the raw feed
+payments,PAY-8215,duplicate_key,low,payment_id PAY-8215 appeared 2 times in the raw feed
+payments,PAY-8268,duplicate_key,low,payment_id PAY-8268 appeared 2 times in the raw feed
+payments,PAY-8327,duplicate_key,low,payment_id PAY-8327 appeared 2 times in the raw feed
+payments,PAY-8436,duplicate_key,low,payment_id PAY-8436 appeared 2 times in the raw feed
+payments,PAY-8567,duplicate_key,low,payment_id PAY-8567 appeared 2 times in the raw feed
+payments,ORD-5928,payment_mismatch,high,"paid ₹37,533 vs order total ₹18,499 (+103% difference)"
+payments,ORD-5936,payment_mismatch,high,"paid ₹39,248 vs order total ₹129,998 (-70% difference)"
+payments,ORD-5780,payment_mismatch,high,"paid ₹4,912 vs order total ₹499 (+884% difference)"
+payments,ORD-6179,payment_mismatch,high,"paid ₹15,905 vs order total ₹36,998 (-57% difference)"
+payments,ORD-5354,payment_mismatch,high,"paid ₹63,720 vs order total ₹17,495 (+264% difference)"
+payments,ORD-5292,payment_mismatch,high,"paid ₹40,810 vs order total ₹2,998 (+1261% difference)"
+payments,ORD-5848,payment_mismatch,high,"paid ₹55,216 vs order total ₹799 (+6811% difference)"
+payments,ORD-6170,payment_mismatch,high,"paid ₹53,876 vs order total ₹23,998 (+125% difference)"
+payments,ORD-5125,payment_mismatch,high,"paid ₹33,946 vs order total ₹92,495 (-63% difference)"
+payments,ORD-5310,payment_mismatch,high,"paid ₹46,337 vs order total ₹10,497 (+341% difference)"
+payments,ORD-5646,payment_mismatch,high,"paid ₹49,055 vs order total ₹3,196 (+1435% difference)"
+payments,ORD-5136,payment_mismatch,high,"paid ₹25,513 vs order total ₹6,998 (+265% difference)"
+payments,ORD-5074,payment_mismatch,high,"paid ₹19,751 vs order total ₹3,196 (+518% difference)"
+payments,ORD-5695,payment_mismatch,high,"paid ₹37,666 vs order total ₹1,996 (+1787% difference)"
+payments,ORD-5234,payment_mismatch,high,"paid ₹63,957 vs order total ₹194,997 (-67% difference)"
+payments,ORD-5336,payment_mismatch,high,"paid ₹3,216 vs order total ₹1,996 (+61% difference)"
+payments,ORD-5379,payment_mismatch,high,"paid ₹5,225 vs order total ₹1,497 (+249% difference)"
+payments,ORD-5482,payment_mismatch,high,"paid ₹6,274 vs order total ₹36,998 (-83% difference)"
+payments,ORD-5202,payment_mismatch,high,"paid ₹13,131 vs order total ₹51,996 (-75% difference)"
+payments,ORD-6087,payment_mismatch,high,"paid ₹16,624 vs order total ₹1,996 (+733% difference)"
+payments,ORD-5635,payment_mismatch,high,"paid ₹34,607 vs order total ₹18,499 (+87% difference)"
+payments,ORD-5271,payment_mismatch,high,"paid ₹42,541 vs order total ₹1,497 (+2742% difference)"
+payments,ORD-5006,payment_mismatch,high,"paid ₹10,082 vs order total ₹59,995 (-83% difference)"
+payments,ORD-5891,payment_mismatch,high,"paid ₹59,409 vs order total ₹1,598 (+3618% difference)"
+payments,ORD-5101,payment_mismatch,high,"paid ₹69,571 vs order total ₹5,996 (+1060% difference)"
+payments,ORD-6178,payment_mismatch,high,"paid ₹67,813 vs order total ₹998 (+6695% difference)"
+payments,ORD-5244,payment_mismatch,high,"paid ₹25,941 vs order total ₹4,497 (+477% difference)"
+payments,ORD-5570,payment_mismatch,high,"paid ₹2,729 vs order total ₹64,995 (-96% difference)"
+payments,ORD-5350,payment_mismatch,high,"paid ₹1,527 vs order total ₹55,497 (-97% difference)"
+payments,ORD-5372,payment_mismatch,high,"paid ₹8,614 vs order total ₹35,996 (-76% difference)"
+payments,ORD-5664,payment_mismatch,high,"paid ₹20,420 vs order total ₹2,495 (+718% difference)"
+payments,ORD-5182,payment_mismatch,high,"paid ₹60,616 vs order total ₹6,998 (+766% difference)"
