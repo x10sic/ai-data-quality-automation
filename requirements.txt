@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.26
+psycopg2-binary>=2.9
+python-dotenv>=1.0
+streamlit>=1.30
+requests>=2.31
+google-generativeai>=0.8
+tabulate>=0.9
