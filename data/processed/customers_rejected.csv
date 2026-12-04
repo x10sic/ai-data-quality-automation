@@ -1,0 +1,27 @@
+customer_id,name,email,signup_date,region,segment,reject_reason
+C1040,Rohan Chopra,rohan.chopra@example.com,,South,Enterprise,unparseable_signup_date
+C1062,Rahul Sharma,rahul.sharma@example.com,,South,Enterprise,unparseable_signup_date
+C1076,Dev Rao,dev.rao@example.com,,West,Enterprise,unparseable_signup_date
+C1162,Meera Chopra,meera.chopra@example.com,,Central,Enterprise,unparseable_signup_date
+C1168,Kabir Khan,kabir.khan@example.com,,Central,Enterprise,unparseable_signup_date
+C1318,Arjun Nair,arjun.nair@example.com,,West,Online,unparseable_signup_date
+C1362,Isha Das,isha.das@example.com,,East,Online,unparseable_signup_date
+C1384,Aarav Singh,aarav.singh@example.com,,Central,Wholesale,unparseable_signup_date
+C1389,Nisha Sharma,nisha.sharma@example.com,,West,Enterprise,unparseable_signup_date
+C1395,Sana Sharma,sana.sharma@example.com,,East,Enterprise,unparseable_signup_date
+C1396,Isha Patel,isha.patel@example.com,,South,Online,unparseable_signup_date
+C1400,Rohan Joshi,rohan.joshi@example.com,,South,Enterprise,unparseable_signup_date
+C1009,Kavya Sharma,kavya.sharma@example.com,2027-01-02,East,Wholesale,future_signup_date
+C1061,Kavya Patel,kavya.patel@example.com,2026-12-27,North,Retail,future_signup_date
+C1181,Rahul Singh,rahul.singh@example.com,2026-12-30,West,Enterprise,future_signup_date
+C1260,Rohan Reddy,rohan.reddy@example.com,2027-01-01,East,Enterprise,future_signup_date
+C1379,Nisha Reddy,nisha.reddy@example.com,2027-01-14,Central,Retail,future_signup_date
+C1001,Dev Patel,,2023-07-29,North,Enterprise,missing_email
+C1014,Rohan Das,,2025-10-22,North,Online,missing_email
+C1039,Manav Gupta,,2025-04-23,South,Online,missing_email
+C1043,Nisha Reddy,,2024-04-10,North,Enterprise,missing_email
+C1108,Rahul Das,,2024-08-27,South,Wholesale,missing_email
+C1175,Vikram Joshi,,2025-01-29,Central,Wholesale,missing_email
+C1326,Kavya Iyer,,2024-05-26,South,Retail,missing_email
+C1337,Rohan Das,,2023-10-02,,Wholesale,missing_email
+C1385,Aarav Menon,,2024-06-12,Central,Online,missing_email
