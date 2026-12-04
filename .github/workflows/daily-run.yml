@@ -5,6 +5,9 @@ on:
     - cron: "30 3 * * *"  # 09:00 IST daily
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -30,3 +33,10 @@ jobs:
             data/processed/anomalies.csv
             data/processed/daily_report.md
             reports/
+      - name: Commit updated outputs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/processed/
+          git diff --cached --quiet || git commit -m "AutoDQ daily run: update report and scores [skip ci]"
+          git push
