@@ -1,0 +1,1226 @@
+order_id,customer_id,order_date,product,category,quantity,unit_price,status
+ORD-5001,C1343,2025-11-13,Headphones,Electronics,5,3499,Pending
+ORD-5002,C1077,2025-11-10,Water Bottle,Stationery,3,799,Pending
+ORD-5003,C1039,19/06/2025,Headphones,Electronics,4,3499,Completed
+ORD-5004,C1121,2025-10-21,Headphones,Electronics,2,3499,Refunded
+ORD-5005,C9413,2025-10-13,Water Bottle,Stationery,3,799,Completed
+ORD-5006,C1288,2025-06-24,Filing Cabinet,Furniture,5,11999,Completed
+ORD-5007,C1308,2025-08-20,Desk Lamp,Furniture,4,1499,Pending
+ORD-5008,C1150,2025-02-24,Laptop Pro 14,Electronics,3,64999,Pending
+ORD-5009,C1210,2025-04-07,Water Bottle,Stationery,2,799,Refunded
+ORD-5010,C1174,21/11/2025,Desk Lamp,Furniture,4,1499,Completed
+ORD-5011,C1069,,Water Bottle,Stationery,4,799,Completed
+ORD-5012,C1261,2025-10-24,Headphones,Electronics,4,3499,Pending
+ORD-5013,C1165,08/11/2025,Office Chair,Furniture,4,8999,Pending
+ORD-5014,C1232,2025-11-05,Keyboard Mech,Electronics,4,4999,Failed
+ORD-5015,C1324,2025-05-29,Headphones,Electronics,3,3499,Pending
+ORD-5016,C1364,2025-09-03,Monitor 27in,Electronics,5,18499,Refunded
+ORD-5017,C1007,,Headphones,Electronics,3,3499,Pending
+ORD-5018,C1083,16/03/2025,Laptop Pro 14,Electronics,1,64999,Failed
+ORD-5019,C1053,15/10/2025,Desk Lamp,Furniture,5,1499,Refunded
+ORD-5020,C1148,31-02-2025,Desk Lamp,Furniture,5,1499,Refunded
+ORD-5021,C1161,2027-01-21,Printer A4,Electronics,4,12999,Failed
+ORD-5022,C1227,2025-11-28,Desk Lamp,Furniture,5,1499,Pending
+ORD-5023,C1039,2025-09-21,Desk Lamp,Furniture,3,1499,Completed
+ORD-5024,C1300,,Printer A4,Electronics,3,12999,Refunded
+ORD-5025,C1027,2025-12-05,Monitor 27in,Electronics,1,18499,Failed
+ORD-5026,C1267,2025-08-01,Office Chair,Furniture,3,8999,Refunded
+ORD-5027,C1170,2025-11-13,Office Chair,Furniture,3,8999,Completed
+ORD-5028,C1315,2025-01-21,Office Chair,Furniture,3,8999,Failed
+ORD-5029,C9529,2025-07-11,Printer A4,Electronics,1,12999,Refunded
+ORD-5030,C1165,27/03/2025,Water Bottle,Stationery,1,799,Completed
+ORD-5031,C1351,03/10/2025,Office Chair,Furniture,2,8999,Refunded
+ORD-5032,C1045,2025-05-09,Office Chair,Furniture,99,8999,Pending
+ORD-5033,C1222,2025-03-02,Keyboard Mech,Electronics,4,4999,Completed
+ORD-5034,C1258,2025-06-04,Filing Cabinet,Furniture,1,11999,Failed
+ORD-5035,C1243,2025-07-20,Water Bottle,Stationery,4,799,Failed
+ORD-5036,C1374,2025-01-06,Monitor 27in,Electronics,3,18499,Pending
+ORD-5037,C1281,2025-06-26,Office Chair,Furniture,99,8999,Pending
+ORD-5038,C1100,18/10/2025,Monitor 27in,Electronics,2,18499,Refunded
+ORD-5039,C1051,2025-06-19,Headphones,Electronics,1,3499,Pending
+ORD-5040,C1163,2025-12-04,Office Chair,Furniture,3,8999,Pending
+ORD-5041,C1220,2025-04-24,Filing Cabinet,Furniture,5,11999,Refunded
+ORD-5042,C1246,2025-06-06,Keyboard Mech,Electronics,3,4999,Completed
+ORD-5043,C1072,2025-11-17,Monitor 27in,Electronics,5,18499,Completed
+ORD-5044,C1297,2025-01-19,Laptop Pro 14,Electronics,5,64999,Refunded
+ORD-5045,C1302,2025-08-26,Monitor 27in,Electronics,3,18499,Completed
+ORD-5046,C1315,2025-03-13,Printer A4,Electronics,3,12999,Pending
+ORD-5047,C1377,2025-01-21,Filing Cabinet,Furniture,5,11999,Refunded
+ORD-5048,C1343,2025-07-04,Desk Lamp,Furniture,1,1499,Refunded
+ORD-5049,C1361,21/05/2025,Laptop Pro 14,Electronics,1,64999,Failed
+ORD-5050,C1194,2025-02-09,Filing Cabinet,Furniture,5,11999,Refunded
+ORD-5051,C1177,2025-11-06,Desk Lamp,Furniture,5,1499,Pending
+ORD-5052,C1144,2025-07-05,Water Bottle,Stationery,2,799,Completed
+ORD-5053,C1247,2025-10-30,Desk Lamp,Furniture,4,1499,Refunded
+ORD-5054,C1083,2025-10-21,Laptop Pro 14,Electronics,2,64999,Pending
+ORD-5055,C1289,05/12/2025,Keyboard Mech,Electronics,2,4999,Completed
+ORD-5056,C1247,2025-11-04,Desk Lamp,Furniture,4,1499,Pending
+ORD-5057,C1176,2025-02-05,Filing Cabinet,Furniture,5,11999,Refunded
+ORD-5058,C1259,2025-11-07,Monitor 27in,Electronics,99,18499,Refunded
+ORD-5059,C1258,2025-12-04,Filing Cabinet,Furniture,5,11999,Completed
+ORD-5060,C1358,2025-09-04,Printer A4,Electronics,5,12999,Refunded
+ORD-5061,C1357,2025-05-11,Notebook Pack,Stationery,5,499,Pending
+ORD-5062,C1132,2025-01-04,Office Chair,Furniture,3,8999,Completed
+ORD-5063,C1162,2025-08-07,Headphones,Electronics,1,3499,Failed
+ORD-5064,C1142,2025-04-15,Keyboard Mech,Electronics,5,4999,Refunded
+ORD-5065,C1158,2025-07-23,Monitor 27in,Electronics,3,18499,Completed
+ORD-5066,C1052,23/06/2025,Desk Lamp,Furniture,4,1499,Completed
+ORD-5067,C1075,2025-02-15,Monitor 27in,Electronics,4,-100,Pending
+ORD-5068,C1206,2025-11-02,Notebook Pack,Stationery,1,499,Pending
+ORD-5069,C1266,31-02-2025,Water Bottle,Stationery,99,799,Pending
+ORD-5070,C9161,2025-05-22,Filing Cabinet,Furniture,2,11999,Failed
+ORD-5071,C1378,2025-10-09,Printer A4,Electronics,4,12999,Failed
+ORD-5072,C1233,2025-05-14,Notebook Pack,Stationery,3,499,Completed
+ORD-5073,C1060,03/10/2025,Headphones,Electronics,1,3499,Failed
+ORD-5074,C1388,2025-12-15,Water Bottle,Stationery,4,799,Completed
+ORD-5075,C1113,2025-06-11,Water Bottle,Stationery,1,799,Failed
+ORD-5076,C1048,2025-06-25,Headphones,Electronics,0,3499,Pending
+ORD-5077,C1138,2025-04-08,Water Bottle,Stationery,3,799,Pending
+ORD-5078,C1104,2025-07-02,Desk Lamp,Furniture,2,1499,Completed
+ORD-5079,C9877,22/01/2025,Office Chair,Furniture,1,8999,Failed
+ORD-5080,C1295,2025-09-19,Filing Cabinet,Furniture,3,11999,Pending
+ORD-5081,C1245,31-02-2025,Filing Cabinet,Furniture,2,11999,Failed
+ORD-5082,C1266,2025-01-07,Printer A4,Electronics,2,12999,Refunded
+ORD-5083,C1133,2025-05-18,Filing Cabinet,Furniture,1,11999,Failed
+ORD-5084,C1359,2025-07-25,Notebook Pack,Stationery,2,499,Pending
+ORD-5085,C1052,2025-10-12,Filing Cabinet,Furniture,2,11999,Refunded
+ORD-5086,C1243,2025-09-13,Desk Lamp,Furniture,2,1499,Failed
+ORD-5087,C1025,2025-01-31,Water Bottle,Stationery,3,799,Failed
+ORD-5088,C1185,2025-05-12,Water Bottle,Stationery,1,799,Refunded
+ORD-5089,C1102,2025-10-03,Office Chair,Furniture,3,8999,Failed
+ORD-5090,C1378,2025-11-11,Notebook Pack,Stationery,3,499,Pending
+ORD-5091,C1208,2025-03-24,Monitor 27in,Electronics,3,18499,Failed
+ORD-5092,C1203,2025-07-05,Notebook Pack,Stationery,3,499,Refunded
+ORD-5093,C1121,2025-02-10,Printer A4,Electronics,2,999999,Refunded
+ORD-5094,C1281,2025-09-26,Office Chair,Furniture,1,8999,Completed
+ORD-5095,C1200,2025-05-26,Office Chair,Furniture,3,8999,Pending
+ORD-5096,C1183,2025-09-01,Monitor 27in,Electronics,5,999999,Failed
+ORD-5097,C1277,2025-11-20,Headphones,Electronics,4,3499,Refunded
+ORD-5098,C1277,2025-06-07,Headphones,Electronics,5,3499,Failed
+ORD-5099,C1070,2025-01-05,Monitor 27in,Electronics,99,18499,Refunded
+ORD-5100,C1306,,Water Bottle,Stationery,0,799,Failed
+ORD-5101,C1128,19/07/2025,Desk Lamp,Furniture,4,1499,Pending
+ORD-5102,C1392,2025-05-20,Keyboard Mech,Electronics,1,4999,Failed
+ORD-5103,C1149,2025-08-20,Printer A4,Electronics,2,12999,Refunded
+ORD-5104,C1012,2025-05-18,Desk Lamp,Furniture,-2,1499,Refunded
+ORD-5105,C1176,13/09/2025,Laptop Pro 14,Electronics,2,-100,Refunded
+ORD-5106,C1075,2025-02-06,Laptop Pro 14,Electronics,3,64999,Pending
+ORD-5107,C1063,2025-07-17,Desk Lamp,Furniture,3,1499,Refunded
+ORD-5108,C1049,2025-08-31,Desk Lamp,Furniture,1,1499,Failed
+ORD-5109,C1282,2025-11-23,Notebook Pack,Stationery,2,499,Failed
+ORD-5110,C1223,2025-05-22,Laptop Pro 14,Electronics,2,64999,Refunded
+ORD-5111,C1354,2025-07-10,Desk Lamp,Furniture,1,1499,Pending
+ORD-5112,C1389,2027-01-15,Monitor 27in,Electronics,4,18499,Pending
+ORD-5113,C1286,2025-08-13,Headphones,Electronics,1,3499,Completed
+ORD-5114,C1021,2025-05-31,Printer A4,Electronics,3,12999,Refunded
+ORD-5115,C1375,03/11/2025,Desk Lamp,Furniture,5,1499,Pending
+ORD-5116,C1135,2025-11-23,Office Chair,Furniture,5,8999,Pending
+ORD-5117,C1123,2027-01-08,Laptop Pro 14,Electronics,5,64999,Refunded
+ORD-5118,C1079,2025-11-25,Desk Lamp,Furniture,5,1499,Completed
+ORD-5119,C1092,2025-09-06,Headphones,Electronics,1,3499,Completed
+ORD-5120,C1360,31-02-2025,Filing Cabinet,Furniture,4,11999,Pending
+ORD-5121,C1041,2025-07-04,Filing Cabinet,Furniture,-2,11999,Refunded
+ORD-5122,C1021,09/02/2025,Notebook Pack,Stationery,1,499,Completed
+ORD-5123,C1270,2025-04-02,Office Chair,Furniture,2,8999,Refunded
+ORD-5124,C1341,2025-04-03,Office Chair,Furniture,5,8999,Failed
+ORD-5125,C1181,16/06/2025,Monitor 27in,Electronics,5,18499,Refunded
+ORD-5126,C1110,2025-05-11,Printer A4,Electronics,3,12999,Refunded
+ORD-5127,C9138,2025-06-04,Water Bottle,Stationery,-2,799,Pending
+ORD-5128,C1284,2025-10-20,Desk Lamp,Furniture,99,1499,Completed
+ORD-5129,C1299,2025-06-03,Water Bottle,Stationery,3,799,Refunded
+ORD-5130,C1248,23/10/2025,Filing Cabinet,Furniture,2,11999,Completed
+ORD-5131,C1196,2027-01-23,Filing Cabinet,Furniture,3,11999,Failed
+ORD-5132,C1395,05/11/2025,Notebook Pack,Stationery,4,499,Refunded
+ORD-5133,C1290,2025-04-24,Laptop Pro 14,Electronics,3,64999,Refunded
+ORD-5134,C1222,2025-03-09,Water Bottle,Stationery,5,799,Refunded
+ORD-5135,C1205,2025-03-08,Filing Cabinet,Furniture,1,11999,Refunded
+ORD-5136,C1101,2025-09-26,Headphones,Electronics,2,3499,Completed
+ORD-5137,C1046,2025-07-07,Keyboard Mech,Electronics,4,4999,Failed
+ORD-5138,C1087,2025-08-15,Notebook Pack,Stationery,5,499,Refunded
+ORD-5139,C1388,2025-01-28,Laptop Pro 14,Electronics,2,64999,Pending
+ORD-5140,C1157,,Keyboard Mech,Electronics,1,4999,Pending
+ORD-5141,C1133,2025-03-14,Headphones,Electronics,2,3499,Completed
+ORD-5142,C1131,2025-11-13,Printer A4,Electronics,5,12999,Refunded
+ORD-5143,C1338,30/05/2025,Laptop Pro 14,Electronics,1,64999,Refunded
+ORD-5144,C1162,2025-02-15,Desk Lamp,Furniture,4,1499,Refunded
+ORD-5145,C1157,2025-03-22,Headphones,Electronics,1,3499,Failed
+ORD-5146,C1257,2026-12-21,Notebook Pack,Stationery,3,499,Refunded
+ORD-5147,C1175,2025-02-14,Laptop Pro 14,Electronics,5,64999,Pending
+ORD-5148,C1160,2025-10-05,Printer A4,Electronics,2,12999,Pending
+ORD-5149,C1071,26/09/2025,Filing Cabinet,Furniture,5,11999,Refunded
+ORD-5150,C1286,2025-04-05,Monitor 27in,Electronics,5,18499,Pending
+ORD-5151,C1211,23/11/2025,Laptop Pro 14,Electronics,3,64999,Failed
+ORD-5152,C1391,2025-11-07,Monitor 27in,Electronics,2,18499,Pending
+ORD-5153,C1353,2025-11-06,Filing Cabinet,Furniture,2,-100,Failed
+ORD-5154,C1099,08/01/2025,Monitor 27in,Electronics,4,18499,Refunded
+ORD-5155,C1225,16/06/2025,Desk Lamp,Furniture,2,1499,Pending
+ORD-5156,C1195,2025-10-20,Printer A4,Electronics,4,12999,Completed
+ORD-5157,C1022,2025-10-03,Headphones,Electronics,1,3499,Completed
+ORD-5158,C1026,2025-06-05,Headphones,Electronics,4,3499,Failed
+ORD-5159,C1028,26/08/2025,Water Bottle,Stationery,2,799,Refunded
+ORD-5160,C1357,2025-06-15,Office Chair,Furniture,5,8999,Pending
+ORD-5161,C1233,29/11/2025,Water Bottle,Stationery,5,799,Pending
+ORD-5162,C1186,2025-09-19,Office Chair,Furniture,1,8999,Pending
+ORD-5163,C1172,2025-03-18,Printer A4,Electronics,5,12999,Pending
+ORD-5164,C1394,2025-04-03,Monitor 27in,Electronics,1,18499,Pending
+ORD-5165,C1235,2025-01-03,Desk Lamp,Furniture,1,1499,Refunded
+ORD-5166,C1210,2025-01-04,Desk Lamp,Furniture,2,1499,Failed
+ORD-5167,C1095,2025-01-19,Filing Cabinet,Furniture,5,11999,Completed
+ORD-5168,C1026,2025-03-24,Filing Cabinet,Furniture,5,11999,Pending
+ORD-5169,C1166,2025-02-04,Water Bottle,Stationery,5,0,Completed
+ORD-5170,C1141,2025-04-18,Keyboard Mech,Electronics,4,4999,Completed
+ORD-5171,C1045,2025-05-28,Office Chair,Furniture,5,8999,Failed
+ORD-5172,C1067,2025-11-20,Keyboard Mech,Electronics,5,4999,Pending
+ORD-5173,C1001,2025-03-02,Filing Cabinet,Furniture,2,11999,Pending
+ORD-5174,C1287,2025-11-24,Filing Cabinet,Furniture,4,11999,Failed
+ORD-5175,C1166,2025-06-20,Keyboard Mech,Electronics,1,4999,Completed
+ORD-5176,C1345,2025-01-19,Monitor 27in,Electronics,2,18499,Refunded
+ORD-5177,C1172,29/01/2025,Monitor 27in,Electronics,4,18499,Failed
+ORD-5178,C1351,2025-07-01,Filing Cabinet,Furniture,3,999999,Pending
+ORD-5179,C1274,2025-07-19,Keyboard Mech,Electronics,1,4999,Completed
+ORD-5180,C1045,20/08/2025,Keyboard Mech,Electronics,3,4999,Failed
+ORD-5181,C1020,2025-08-16,Desk Lamp,Furniture,5,1499,Refunded
+ORD-5182,C1376,2025-06-17,Headphones,Electronics,2,3499,Completed
+ORD-5183,C1366,09/06/2025,Headphones,Electronics,2,0,Completed
+ORD-5184,C1393,2025-10-23,Notebook Pack,Stationery,4,499,Pending
+ORD-5185,C1164,2025-05-20,Notebook Pack,Stationery,2,499,Failed
+ORD-5186,C1053,2025-06-13,Office Chair,Furniture,1,8999,Failed
+ORD-5187,C1174,2026-12-06,Filing Cabinet,Furniture,2,11999,Refunded
+ORD-5188,C1201,2025-10-31,Laptop Pro 14,Electronics,1,64999,Refunded
+ORD-5189,C1366,10/02/2025,Filing Cabinet,Furniture,3,11999,Refunded
+ORD-5190,C1358,2025-11-26,Filing Cabinet,Furniture,2,11999,Refunded
+ORD-5191,C1316,2025-04-04,Water Bottle,Stationery,2,799,Failed
+ORD-5192,C1058,2025-03-29,Notebook Pack,Stationery,4,499,Failed
+ORD-5193,C1366,2025-11-29,Filing Cabinet,Furniture,5,11999,Failed
+ORD-5194,C1318,2025-09-04,Headphones,Electronics,4,3499,Failed
+ORD-5195,C1291,2025-05-01,Desk Lamp,Furniture,5,1499,Completed
+ORD-5196,C1167,2025-04-01,Filing Cabinet,Furniture,4,11999,Refunded
+ORD-5197,C1395,2025-11-27,Office Chair,Furniture,5,8999,Completed
+ORD-5198,C1326,2025-12-05,Desk Lamp,Furniture,2,1499,Failed
+ORD-5199,C1349,2025-12-14,Printer A4,Electronics,5,12999,Refunded
+ORD-5200,C1262,2025-05-31,Notebook Pack,Stationery,1,499,Completed
+ORD-5201,C1145,2025-10-30,Laptop Pro 14,Electronics,5,64999,Failed
+ORD-5202,C1340,2025-10-12,Printer A4,Electronics,4,12999,Failed
+ORD-5203,C1065,2025-01-09,Printer A4,Electronics,2,12999,Refunded
+ORD-5204,C1213,06/11/2025,Printer A4,Electronics,2,12999,Pending
+ORD-5205,C1197,2025-11-06,Water Bottle,Stationery,5,799,Refunded
+ORD-5206,C1296,2025-10-18,Desk Lamp,Furniture,5,1499,Failed
+ORD-5207,C1073,2025-05-24,Office Chair,Furniture,5,8999,Completed
+ORD-5208,C1380,2025-11-21,Headphones,Electronics,5,3499,Failed
+ORD-5209,C1006,2025-08-29,Filing Cabinet,Furniture,1,11999,Failed
+ORD-5210,C1149,2025-11-02,Printer A4,Electronics,3,12999,Failed
+ORD-5211,C1337,2025-11-16,Laptop Pro 14,Electronics,4,64999,Refunded
+ORD-5212,C1143,21/05/2025,Office Chair,Furniture,2,8999,Completed
+ORD-5213,C1078,2025-03-31,Office Chair,Furniture,5,8999,Pending
+ORD-5214,C1176,01/11/2025,Water Bottle,Stationery,2,799,Pending
+ORD-5215,C1226,2025-10-23,Water Bottle,Stationery,4,799,Failed
+ORD-5216,C1086,2025-09-01,Laptop Pro 14,Electronics,3,64999,Pending
+ORD-5217,C9949,2025-07-15,Printer A4,Electronics,4,12999,Completed
+ORD-5218,C1222,2025-05-20,Office Chair,Furniture,5,8999,Failed
+ORD-5219,C1396,2025-12-11,Office Chair,Furniture,3,8999,Pending
+ORD-5220,C1161,2025-02-04,Headphones,Electronics,3,3499,Completed
+ORD-5221,C1372,2025-01-13,Headphones,Electronics,1,3499,Completed
+ORD-5222,C1363,2025-11-06,Filing Cabinet,Furniture,2,11999,Pending
+ORD-5223,C1039,2025-05-22,Office Chair,Furniture,2,8999,Failed
+ORD-5224,C1032,2025-01-31,Keyboard Mech,Electronics,2,4999,Failed
+ORD-5225,C1103,2025-09-09,Monitor 27in,Electronics,4,18499,Refunded
+ORD-5226,C1367,31-02-2025,Desk Lamp,Furniture,5,1499,Completed
+ORD-5227,C1077,,Filing Cabinet,Furniture,3,0,Completed
+ORD-5228,C1201,2025-09-09,Printer A4,Electronics,3,12999,Refunded
+ORD-5229,C1353,2025-10-18,Office Chair,Furniture,5,8999,Failed
+ORD-5230,C1332,2025-06-24,Notebook Pack,Stationery,3,499,Refunded
+ORD-5231,C1339,2025-02-24,Keyboard Mech,Electronics,2,0,Failed
+ORD-5232,C1098,2025-10-31,Water Bottle,Stationery,1,799,Refunded
+ORD-5233,C1231,,Office Chair,Furniture,5,8999,Failed
+ORD-5234,C1061,2025-09-25,Laptop Pro 14,Electronics,3,64999,Pending
+ORD-5235,C1251,2025-11-13,Filing Cabinet,Furniture,2,-100,Pending
+ORD-5236,C1050,2025-10-30,Laptop Pro 14,Electronics,2,64999,Completed
+ORD-5237,C1033,2025-12-14,Office Chair,Furniture,4,8999,Completed
+ORD-5238,C1110,2025-06-21,Filing Cabinet,Furniture,5,11999,Failed
+ORD-5239,C1085,2025-01-21,Monitor 27in,Electronics,4,18499,Refunded
+ORD-5240,C1004,2025-11-30,Monitor 27in,Electronics,1,18499,Failed
+ORD-5241,C1328,03/05/2025,Printer A4,Electronics,4,12999,Completed
+ORD-5242,C1046,2025-06-28,Filing Cabinet,Furniture,2,11999,Pending
+ORD-5243,C1317,2025-10-04,Desk Lamp,Furniture,1,1499,Refunded
+ORD-5244,C1077,2025-08-31,Desk Lamp,Furniture,3,1499,Pending
+ORD-5245,C1223,2025-08-21,Laptop Pro 14,Electronics,1,64999,Completed
+ORD-5246,C1060,2025-08-16,Headphones,Electronics,2,999999,Failed
+ORD-5247,C1118,2025-02-20,Printer A4,Electronics,2,12999,Refunded
+ORD-5248,C1300,2025-03-16,Desk Lamp,Furniture,4,1499,Refunded
+ORD-5249,C1100,2025-04-14,Monitor 27in,Electronics,4,18499,Completed
+ORD-5250,C1239,2025-06-25,Filing Cabinet,Furniture,1,11999,Failed
+ORD-5251,C1314,11/10/2025,Filing Cabinet,Furniture,2,11999,Completed
+ORD-5252,C1303,2025-01-08,Printer A4,Electronics,5,12999,Pending
+ORD-5253,C1303,2025-01-03,Desk Lamp,Furniture,3,1499,Completed
+ORD-5254,C1218,2025-02-20,Laptop Pro 14,Electronics,4,64999,Pending
+ORD-5255,C1209,2025-06-01,Office Chair,Furniture,5,8999,Completed
+ORD-5256,C1236,13/01/2025,Laptop Pro 14,Electronics,4,64999,Refunded
+ORD-5257,C1321,2025-11-18,Monitor 27in,Electronics,4,18499,Failed
+ORD-5258,C1358,2025-04-17,Headphones,Electronics,1,3499,Completed
+ORD-5259,C1346,2026-12-29,Filing Cabinet,Furniture,3,11999,Failed
+ORD-5260,C1332,2027-01-19,Water Bottle,Stationery,5,799,Pending
+ORD-5261,C1245,2025-04-18,Monitor 27in,Electronics,3,18499,Pending
+ORD-5262,C1217,2026-12-27,Notebook Pack,Stationery,3,499,Refunded
+ORD-5263,C1364,2025-05-30,Water Bottle,Stationery,5,799,Failed
+ORD-5264,C1042,2025-02-09,Office Chair,Furniture,2,8999,Failed
+ORD-5265,C1267,,Office Chair,Furniture,2,8999,Refunded
+ORD-5266,C1378,2025-02-02,Headphones,Electronics,2,3499,Pending
+ORD-5267,C1331,2025-12-07,Headphones,Electronics,3,3499,Refunded
+ORD-5268,C1157,2025-09-05,Water Bottle,Stationery,3,799,Failed
+ORD-5269,C1086,2025-10-02,Laptop Pro 14,Electronics,2,64999,Pending
+ORD-5270,C1163,2025-07-09,Monitor 27in,Electronics,2,18499,Completed
+ORD-5271,C1084,2025-01-13,Notebook Pack,Stationery,3,499,Refunded
+ORD-5272,C1379,2025-11-28,Monitor 27in,Electronics,4,18499,Refunded
+ORD-5273,C1374,2025-02-27,Keyboard Mech,Electronics,5,4999,Completed
+ORD-5274,C1113,2025-01-29,Monitor 27in,Electronics,5,999999,Pending
+ORD-5275,C1143,2025-08-17,Filing Cabinet,Furniture,5,11999,Completed
+ORD-5276,C1310,2027-01-16,Headphones,Electronics,4,3499,Failed
+ORD-5277,C1198,2025-06-29,Printer A4,Electronics,2,12999,Refunded
+ORD-5278,C1380,2025-05-28,Headphones,Electronics,1,3499,Refunded
+ORD-5279,C1074,26/09/2025,Printer A4,Electronics,2,12999,Completed
+ORD-5280,C1140,2025-10-18,Filing Cabinet,Furniture,4,11999,Pending
+ORD-5281,C1252,2025-10-27,Desk Lamp,Furniture,2,1499,Refunded
+ORD-5282,C1154,2025-08-30,Desk Lamp,Furniture,1,1499,Failed
+ORD-5283,C9783,2025-02-04,Printer A4,Electronics,2,12999,Failed
+ORD-5284,C1322,2025-03-03,Filing Cabinet,Furniture,4,11999,Completed
+ORD-5285,C1237,2025-03-25,Keyboard Mech,Electronics,2,4999,Failed
+ORD-5286,C1328,2025-11-18,Printer A4,Electronics,3,12999,Completed
+ORD-5287,C1351,2025-07-05,Filing Cabinet,Furniture,2,11999,Failed
+ORD-5288,C1399,2025-03-25,Monitor 27in,Electronics,1,18499,Pending
+ORD-5289,C1287,27/09/2025,Headphones,Electronics,2,3499,Completed
+ORD-5290,C1068,2025-06-09,Printer A4,Electronics,4,12999,Pending
+ORD-5291,C1089,,Water Bottle,Stationery,5,799,Completed
+ORD-5292,C1117,2025-02-10,Desk Lamp,Furniture,2,1499,Completed
+ORD-5293,C1022,31-02-2025,Office Chair,Furniture,1,8999,Completed
+ORD-5294,C1155,05/03/2025,Water Bottle,Stationery,1,799,Pending
+ORD-5295,C1047,23/05/2025,Filing Cabinet,Furniture,2,11999,Failed
+ORD-5296,C1314,20/02/2025,Notebook Pack,Stationery,2,499,Completed
+ORD-5297,C1088,20/02/2025,Headphones,Electronics,2,3499,Refunded
+ORD-5298,C1055,2025-07-14,Notebook Pack,Stationery,5,499,Pending
+ORD-5299,C1239,2025-07-04,Printer A4,Electronics,1,12999,Completed
+ORD-5300,C1234,2025-08-16,Office Chair,Furniture,3,8999,Refunded
+ORD-5301,C1244,07/01/2025,Keyboard Mech,Electronics,4,4999,Refunded
+ORD-5302,C1044,30/10/2025,Office Chair,Furniture,4,8999,Pending
+ORD-5303,C1305,30/04/2025,Office Chair,Furniture,3,8999,Refunded
+ORD-5304,C1330,2025-12-08,Keyboard Mech,Electronics,5,4999,Refunded
+ORD-5305,C1056,2025-04-29,Water Bottle,Stationery,5,799,Pending
+ORD-5306,C1256,2025-07-15,Laptop Pro 14,Electronics,1,64999,Failed
+ORD-5307,C1040,2025-09-10,Monitor 27in,Electronics,3,18499,Pending
+ORD-5308,C1176,10/01/2025,Keyboard Mech,Electronics,4,4999,Completed
+ORD-5309,C1193,31-02-2025,Printer A4,Electronics,1,12999,Pending
+ORD-5310,C1221,2025-09-07,Headphones,Electronics,3,3499,Refunded
+ORD-5311,C1081,2025-09-11,Headphones,Electronics,5,3499,Refunded
+ORD-5312,C9046,2025-07-07,Filing Cabinet,Furniture,3,11999,Completed
+ORD-5313,C1183,2026-12-20,Notebook Pack,Stationery,4,499,Pending
+ORD-5314,C1034,2025-03-28,Desk Lamp,Furniture,3,1499,Failed
+ORD-5315,C1264,2025-08-29,Laptop Pro 14,Electronics,4,64999,Failed
+ORD-5316,C1251,2025-06-22,Printer A4,Electronics,5,12999,Failed
+ORD-5317,C1104,08/02/2025,Monitor 27in,Electronics,5,18499,Pending
+ORD-5318,C1206,2025-02-17,Keyboard Mech,Electronics,3,4999,Completed
+ORD-5319,C1272,2025-02-09,Filing Cabinet,Furniture,3,11999,Failed
+ORD-5320,C1103,2025-09-21,Headphones,Electronics,3,3499,Pending
+ORD-5321,C1110,2025-08-28,Laptop Pro 14,Electronics,5,64999,Refunded
+ORD-5322,C1076,03/06/2025,Filing Cabinet,Furniture,1,11999,Refunded
+ORD-5323,C1137,2025-05-12,Notebook Pack,Stationery,1,499,Pending
+ORD-5324,C1126,2025-09-06,Printer A4,Electronics,2,12999,Refunded
+ORD-5325,C1015,2025-12-04,Printer A4,Electronics,1,12999,Completed
+ORD-5326,C1161,28/07/2025,Water Bottle,Stationery,1,799,Completed
+ORD-5327,C1257,25/10/2025,Printer A4,Electronics,2,12999,Failed
+ORD-5328,C1161,19/07/2025,Water Bottle,Stationery,1,799,Pending
+ORD-5329,C1141,2025-10-29,Printer A4,Electronics,2,12999,Failed
+ORD-5330,C1127,2025-03-16,Office Chair,Furniture,3,8999,Failed
+ORD-5331,C1018,2025-01-28,Keyboard Mech,Electronics,1,4999,Pending
+ORD-5332,C1359,2025-03-04,Keyboard Mech,Electronics,5,4999,Pending
+ORD-5333,C1131,2025-05-01,Water Bottle,Stationery,0,799,Pending
+ORD-5334,C1209,11/02/2025,Water Bottle,Stationery,3,799,Refunded
+ORD-5335,C1217,2025-03-24,Water Bottle,Stationery,4,799,Completed
+ORD-5336,C1378,2025-01-27,Notebook Pack,Stationery,4,499,Pending
+ORD-5337,C1161,2025-05-08,Water Bottle,Stationery,-2,799,Pending
+ORD-5338,C1245,2025-03-30,Filing Cabinet,Furniture,4,11999,Failed
+ORD-5339,C1202,2025-10-20,Keyboard Mech,Electronics,2,4999,Completed
+ORD-5340,C1237,2025-03-28,Headphones,Electronics,5,3499,Refunded
+ORD-5341,C1088,2025-09-27,Filing Cabinet,Furniture,3,11999,Refunded
+ORD-5342,C1137,2025-03-08,Water Bottle,Stationery,1,799,Pending
+ORD-5343,C1347,2025-03-16,Filing Cabinet,Furniture,2,11999,Failed
+ORD-5344,C1299,2025-01-06,Desk Lamp,Furniture,5,1499,Failed
+ORD-5345,C1377,2025-10-13,Printer A4,Electronics,2,12999,Failed
+ORD-5346,C1344,2025-01-24,Desk Lamp,Furniture,4,1499,Refunded
+ORD-5347,C1287,2025-03-28,Keyboard Mech,Electronics,4,4999,Failed
+ORD-5348,C1222,23/01/2025,Water Bottle,Stationery,2,799,Refunded
+ORD-5349,C1135,2025-05-16,Keyboard Mech,Electronics,3,4999,Refunded
+ORD-5350,C1078,2025-11-22,Monitor 27in,Electronics,3,18499,Completed
+ORD-5351,C1241,2025-08-12,Desk Lamp,Furniture,2,1499,Refunded
+ORD-5352,C1249,2025-03-17,Laptop Pro 14,Electronics,4,64999,Completed
+ORD-5353,C1261,2025-12-06,Desk Lamp,Furniture,3,1499,Completed
+ORD-5354,C1127,2025-06-18,Headphones,Electronics,5,3499,Completed
+ORD-5355,C1166,2025-12-04,Printer A4,Electronics,3,12999,Failed
+ORD-5356,C1319,2025-10-19,Filing Cabinet,Furniture,1,11999,Completed
+ORD-5357,C1281,2025-07-24,Keyboard Mech,Electronics,3,4999,Pending
+ORD-5358,C1400,2025-12-01,Printer A4,Electronics,-2,12999,Failed
+ORD-5359,C1351,19/02/2025,Water Bottle,Stationery,4,799,Pending
+ORD-5360,C1289,05/08/2025,Water Bottle,Stationery,4,799,Pending
+ORD-5361,C1238,21/03/2025,Printer A4,Electronics,4,12999,Completed
+ORD-5362,C1245,03/06/2025,Keyboard Mech,Electronics,4,4999,Refunded
+ORD-5363,C1024,2025-07-31,Keyboard Mech,Electronics,5,4999,Failed
+ORD-5364,C1009,2025-04-02,Notebook Pack,Stationery,3,499,Refunded
+ORD-5365,C1161,2025-12-10,Laptop Pro 14,Electronics,1,64999,Failed
+ORD-5366,C1310,2025-08-11,Notebook Pack,Stationery,2,499,Completed
+ORD-5367,C1355,2025-11-05,Printer A4,Electronics,99,12999,Failed
+ORD-5368,C1354,2025-02-14,Filing Cabinet,Furniture,5,11999,Completed
+ORD-5369,C1097,2025-11-29,Desk Lamp,Furniture,1,1499,Pending
+ORD-5370,C1238,2025-03-01,Printer A4,Electronics,5,12999,Pending
+ORD-5371,C1300,2025-07-20,Water Bottle,Stationery,4,799,Completed
+ORD-5372,C1378,2025-05-29,Office Chair,Furniture,4,8999,Refunded
+ORD-5373,C1348,2025-04-29,Water Bottle,Stationery,5,799,Completed
+ORD-5374,C1332,2025-09-11,Printer A4,Electronics,5,12999,Failed
+ORD-5375,C1241,2025-04-23,Water Bottle,Stationery,0,799,Failed
+ORD-5376,C1365,2025-12-11,Filing Cabinet,Furniture,4,11999,Failed
+ORD-5377,C1384,2025-03-30,Water Bottle,Stationery,2,799,Refunded
+ORD-5378,C1121,31-02-2025,Office Chair,Furniture,4,8999,Completed
+ORD-5379,C9065,2025-02-28,Notebook Pack,Stationery,3,499,Completed
+ORD-5380,C1182,2025-10-13,Headphones,Electronics,2,3499,Pending
+ORD-5381,C1225,26/02/2025,Headphones,Electronics,5,3499,Completed
+ORD-5382,C1061,2025-03-22,Headphones,Electronics,1,3499,Refunded
+ORD-5383,C1332,04/03/2025,Headphones,Electronics,4,3499,Refunded
+ORD-5384,C1175,2025-05-17,Printer A4,Electronics,1,12999,Refunded
+ORD-5385,C1216,2025-08-08,Notebook Pack,Stationery,2,499,Refunded
+ORD-5386,C1016,22/09/2025,Water Bottle,Stationery,5,799,Completed
+ORD-5387,C1223,05/12/2025,Notebook Pack,Stationery,3,499,Pending
+ORD-5388,C1339,2025-08-03,Filing Cabinet,Furniture,1,11999,Failed
+ORD-5389,C1313,2025-08-17,Notebook Pack,Stationery,0,499,Refunded
+ORD-5390,C9342,2025-03-06,Notebook Pack,Stationery,4,499,Failed
+ORD-5391,C1175,15/01/2025,Desk Lamp,Furniture,1,1499,Failed
+ORD-5392,C1057,2025-05-13,Desk Lamp,Furniture,3,1499,Failed
+ORD-5393,C1230,2025-08-21,Office Chair,Furniture,1,8999,Pending
+ORD-5394,C1341,2025-06-29,Filing Cabinet,Furniture,5,11999,Pending
+ORD-5395,C1265,2025-07-04,Printer A4,Electronics,5,12999,Pending
+ORD-5396,C1067,2025-07-09,Printer A4,Electronics,4,12999,Refunded
+ORD-5397,C1136,2025-08-14,Filing Cabinet,Furniture,5,11999,Refunded
+ORD-5398,C1365,20/09/2025,Printer A4,Electronics,2,12999,Completed
+ORD-5399,C1287,05/11/2025,Desk Lamp,Furniture,4,1499,Completed
+ORD-5400,C1079,2025-07-11,Office Chair,Furniture,3,8999,Refunded
+ORD-5401,C1025,2025-05-26,Laptop Pro 14,Electronics,2,64999,Refunded
+ORD-5402,C1023,2025-10-17,Laptop Pro 14,Electronics,1,64999,Failed
+ORD-5403,C1068,2025-08-24,Printer A4,Electronics,4,12999,Refunded
+ORD-5404,C1320,2025-07-22,Monitor 27in,Electronics,3,18499,Completed
+ORD-5405,C9645,2025-06-08,Water Bottle,Stationery,3,799,Completed
+ORD-5406,C1296,2025-09-25,Headphones,Electronics,1,3499,Refunded
+ORD-5407,C1093,2025-04-16,Headphones,Electronics,1,3499,Refunded
+ORD-5408,C1024,2025-06-24,Office Chair,Furniture,5,8999,Refunded
+ORD-5409,C1059,2025-05-27,Laptop Pro 14,Electronics,5,64999,Failed
+ORD-5410,C1087,2025-04-03,Office Chair,Furniture,2,8999,Completed
+ORD-5411,C1166,2025-03-03,Keyboard Mech,Electronics,4,4999,Pending
+ORD-5412,C1259,2025-02-01,Filing Cabinet,Furniture,5,11999,Refunded
+ORD-5413,C1010,2025-12-12,Office Chair,Furniture,99,8999,Pending
+ORD-5414,C1326,2025-03-14,Keyboard Mech,Electronics,5,4999,Pending
+ORD-5415,C1285,,Desk Lamp,Furniture,5,1499,Refunded
+ORD-5416,C1031,2025-11-03,Filing Cabinet,Furniture,3,11999,Refunded
+ORD-5417,C1024,2025-02-05,Notebook Pack,Stationery,2,499,Refunded
+ORD-5418,C1222,12/06/2025,Office Chair,Furniture,2,8999,Failed
+ORD-5419,C1165,2025-11-03,Keyboard Mech,Electronics,4,4999,Pending
+ORD-5420,C1345,2025-09-08,Laptop Pro 14,Electronics,5,64999,Completed
+ORD-5421,C1344,12/07/2025,Office Chair,Furniture,5,8999,Failed
+ORD-5422,C1005,2025-04-09,Printer A4,Electronics,2,12999,Pending
+ORD-5423,C1099,05/06/2025,Laptop Pro 14,Electronics,3,64999,Pending
+ORD-5424,C1361,11/04/2025,Desk Lamp,Furniture,4,0,Refunded
+ORD-5425,C1283,2025-12-11,Office Chair,Furniture,3,8999,Pending
+ORD-5426,C1133,2025-09-25,Office Chair,Furniture,5,8999,Failed
+ORD-5427,C1273,2025-08-21,Desk Lamp,Furniture,1,1499,Refunded
+ORD-5428,C1141,2025-09-11,Laptop Pro 14,Electronics,3,64999,Completed
+ORD-5429,C1230,2025-06-21,Desk Lamp,Furniture,1,1499,Completed
+ORD-5430,C1101,2025-11-17,Desk Lamp,Furniture,4,1499,Completed
+ORD-5431,C1321,2025-05-07,Water Bottle,Stationery,4,799,Pending
+ORD-5432,C1122,2025-11-14,Notebook Pack,Stationery,1,499,Completed
+ORD-5433,C1018,2025-02-03,Water Bottle,Stationery,5,799,Completed
+ORD-5434,C1034,2026-12-08,Water Bottle,Stationery,1,799,Failed
+ORD-5435,C1120,2025-11-16,Printer A4,Electronics,4,12999,Refunded
+ORD-5436,C1174,2025-01-14,Water Bottle,Stationery,4,799,Failed
+ORD-5437,C1035,2025-10-21,Filing Cabinet,Furniture,2,999999,Failed
+ORD-5438,C1096,2025-01-31,Notebook Pack,Stationery,4,499,Refunded
+ORD-5439,C1398,2025-11-05,Headphones,Electronics,3,3499,Failed
+ORD-5440,C1030,14/10/2025,Laptop Pro 14,Electronics,5,64999,Refunded
+ORD-5441,C1104,2025-12-08,Notebook Pack,Stationery,2,499,Refunded
+ORD-5442,C1172,2025-03-25,Filing Cabinet,Furniture,3,11999,Completed
+ORD-5443,C1355,2025-05-03,Water Bottle,Stationery,2,799,Failed
+ORD-5444,C1004,2025-01-16,Printer A4,Electronics,2,12999,Pending
+ORD-5445,C1392,2025-04-12,Keyboard Mech,Electronics,4,4999,Pending
+ORD-5446,C1284,01/04/2025,Desk Lamp,Furniture,3,1499,Completed
+ORD-5447,C1057,2025-08-22,Laptop Pro 14,Electronics,2,64999,Failed
+ORD-5448,C1223,2026-12-14,Monitor 27in,Electronics,5,18499,Pending
+ORD-5449,C1163,06/05/2025,Desk Lamp,Furniture,2,1499,Pending
+ORD-5450,C1028,06/03/2025,Headphones,Electronics,3,3499,Refunded
+ORD-5451,C1315,2025-11-27,Desk Lamp,Furniture,1,1499,Failed
+ORD-5452,C1192,2025-09-11,Water Bottle,Stationery,5,799,Refunded
+ORD-5453,C1232,2025-06-06,Filing Cabinet,Furniture,1,11999,Refunded
+ORD-5454,C1282,2025-06-01,Filing Cabinet,Furniture,2,11999,Failed
+ORD-5455,C1173,2025-07-29,Desk Lamp,Furniture,5,1499,Refunded
+ORD-5456,C1120,2025-02-12,Notebook Pack,Stationery,3,499,Completed
+ORD-5457,C1020,2025-12-12,Keyboard Mech,Electronics,2,4999,Failed
+ORD-5458,C1386,2025-05-14,Keyboard Mech,Electronics,2,4999,Failed
+ORD-5459,C1208,2025-01-07,Keyboard Mech,Electronics,3,4999,Pending
+ORD-5460,C1243,2025-10-10,Printer A4,Electronics,2,12999,Refunded
+ORD-5461,C1395,2025-08-13,Notebook Pack,Stationery,1,499,Completed
+ORD-5462,C9829,2025-07-01,Notebook Pack,Stationery,2,499,Refunded
+ORD-5463,C1154,,Printer A4,Electronics,4,12999,Completed
+ORD-5464,C1291,2025-11-08,Monitor 27in,Electronics,2,18499,Refunded
+ORD-5465,C1198,19/10/2025,Printer A4,Electronics,2,12999,Failed
+ORD-5466,C1017,2025-01-14,Office Chair,Furniture,2,8999,Completed
+ORD-5467,C1269,2027-01-07,Printer A4,Electronics,3,12999,Completed
+ORD-5468,C1081,2025-08-03,Monitor 27in,Electronics,3,18499,Completed
+ORD-5469,C1222,2025-03-23,Printer A4,Electronics,2,12999,Failed
+ORD-5470,C1142,2025-08-17,Filing Cabinet,Furniture,2,11999,Refunded
+ORD-5471,C1252,2025-02-16,Filing Cabinet,Furniture,2,11999,Refunded
+ORD-5472,C1090,2025-11-13,Notebook Pack,Stationery,3,499,Refunded
+ORD-5473,C1358,2025-03-22,Printer A4,Electronics,2,12999,Failed
+ORD-5474,C1391,2025-02-09,Office Chair,Furniture,2,8999,Failed
+ORD-5475,C1023,2025-12-12,Printer A4,Electronics,4,12999,Refunded
+ORD-5476,C1006,2025-03-11,Notebook Pack,Stationery,4,499,Refunded
+ORD-5477,C1125,30/08/2025,Water Bottle,Stationery,4,799,Pending
+ORD-5478,C1064,2025-02-09,Monitor 27in,Electronics,1,18499,Completed
+ORD-5479,C9691,2025-08-15,Keyboard Mech,Electronics,2,4999,Completed
+ORD-5480,C1025,2025-05-08,Printer A4,Electronics,3,12999,Pending
+ORD-5481,C1173,2025-02-02,Desk Lamp,Furniture,-2,1499,Completed
+ORD-5482,C1168,2025-11-16,Monitor 27in,Electronics,2,18499,Refunded
+ORD-5483,C1166,2025-06-11,Printer A4,Electronics,1,12999,Pending
+ORD-5484,C1333,31-02-2025,Water Bottle,Stationery,2,799,Pending
+ORD-5485,C1053,2025-10-19,Printer A4,Electronics,3,12999,Completed
+ORD-5486,C1348,2025-03-10,Filing Cabinet,Furniture,3,11999,Failed
+ORD-5487,C1300,2025-04-30,Water Bottle,Stationery,1,799,Completed
+ORD-5488,C1159,2025-05-05,Desk Lamp,Furniture,1,1499,Completed
+ORD-5489,C1193,31-02-2025,Monitor 27in,Electronics,3,18499,Refunded
+ORD-5490,C9810,28/11/2025,Notebook Pack,Stationery,2,499,Completed
+ORD-5491,C1028,08/05/2025,Desk Lamp,Furniture,3,1499,Pending
+ORD-5492,C9890,2025-04-09,Filing Cabinet,Furniture,4,11999,Pending
+ORD-5493,C1105,2025-08-28,Desk Lamp,Furniture,2,1499,Pending
+ORD-5494,C1147,2025-04-14,Desk Lamp,Furniture,4,1499,Refunded
+ORD-5495,C1226,2025-08-10,Office Chair,Furniture,3,8999,Refunded
+ORD-5496,C1154,2025-03-31,Laptop Pro 14,Electronics,4,64999,Refunded
+ORD-5497,C1247,2025-08-29,Keyboard Mech,Electronics,4,4999,Pending
+ORD-5498,C1192,22/07/2025,Laptop Pro 14,Electronics,1,64999,Failed
+ORD-5499,C1037,31-02-2025,Printer A4,Electronics,4,12999,Completed
+ORD-5500,C1131,2025-06-28,Printer A4,Electronics,5,12999,Refunded
+ORD-5501,C1377,2025-07-05,Notebook Pack,Stationery,1,499,Completed
+ORD-5502,C1076,06/12/2025,Monitor 27in,Electronics,3,18499,Completed
+ORD-5503,C1204,2025-02-11,Office Chair,Furniture,1,8999,Pending
+ORD-5504,C1155,2025-07-15,Printer A4,Electronics,2,12999,Refunded
+ORD-5505,C1177,18/04/2025,Office Chair,Furniture,1,8999,Refunded
+ORD-5506,C1001,2025-08-02,Keyboard Mech,Electronics,1,4999,Failed
+ORD-5507,C1069,2025-02-26,Printer A4,Electronics,2,12999,Pending
+ORD-5508,C1389,2025-07-29,Monitor 27in,Electronics,2,18499,Completed
+ORD-5509,C1142,,Monitor 27in,Electronics,1,18499,Pending
+ORD-5510,C1032,2025-12-07,Water Bottle,Stationery,4,799,Completed
+ORD-5511,C1267,2025-09-06,Office Chair,Furniture,2,999999,Failed
+ORD-5512,C1176,2025-07-04,Filing Cabinet,Furniture,4,11999,Refunded
+ORD-5513,C9891,2025-03-13,Filing Cabinet,Furniture,1,11999,Completed
+ORD-5514,C1128,04/12/2025,Headphones,Electronics,3,3499,Refunded
+ORD-5515,C9368,2025-06-16,Desk Lamp,Furniture,1,1499,Pending
+ORD-5516,C1042,01/09/2025,Filing Cabinet,Furniture,4,11999,Completed
+ORD-5517,C1267,2025-09-16,Printer A4,Electronics,3,12999,Refunded
+ORD-5518,C1240,2025-03-01,Office Chair,Furniture,3,8999,Pending
+ORD-5519,C1359,2025-01-15,Desk Lamp,Furniture,2,1499,Failed
+ORD-5520,C1244,2025-12-07,Printer A4,Electronics,3,12999,Refunded
+ORD-5521,C1393,2026-12-26,Office Chair,Furniture,3,8999,Refunded
+ORD-5522,C1120,2025-02-14,Printer A4,Electronics,5,12999,Failed
+ORD-5523,C1189,2025-07-14,Filing Cabinet,Furniture,2,11999,Completed
+ORD-5524,C1199,2025-07-06,Keyboard Mech,Electronics,1,4999,Pending
+ORD-5525,C1005,16/03/2025,Headphones,Electronics,5,3499,Failed
+ORD-5526,C1146,2025-01-18,Desk Lamp,Furniture,4,1499,Failed
+ORD-5527,C1294,2025-09-11,Headphones,Electronics,1,3499,Refunded
+ORD-5528,C1376,27/01/2025,Laptop Pro 14,Electronics,3,64999,Pending
+ORD-5529,C1082,2025-06-22,Water Bottle,Stationery,4,799,Refunded
+ORD-5530,C1145,2025-10-08,Notebook Pack,Stationery,4,499,Pending
+ORD-5531,C1364,2025-10-23,Notebook Pack,Stationery,5,499,Refunded
+ORD-5532,C1101,,Keyboard Mech,Electronics,2,4999,Completed
+ORD-5533,C1087,2025-08-31,Monitor 27in,Electronics,4,18499,Completed
+ORD-5534,C1077,2025-01-18,Office Chair,Furniture,5,8999,Refunded
+ORD-5535,C1335,2025-12-10,Water Bottle,Stationery,3,799,Refunded
+ORD-5536,C1006,2025-09-08,Printer A4,Electronics,3,12999,Pending
+ORD-5537,C1141,2025-10-31,Laptop Pro 14,Electronics,5,64999,Refunded
+ORD-5538,C1033,2025-10-03,Printer A4,Electronics,3,12999,Completed
+ORD-5539,C1272,2025-10-27,Printer A4,Electronics,5,12999,Completed
+ORD-5540,C9457,2025-03-04,Desk Lamp,Furniture,1,1499,Pending
+ORD-5541,C1018,2025-06-02,Monitor 27in,Electronics,1,18499,Pending
+ORD-5542,C1266,2025-10-01,Printer A4,Electronics,1,12999,Refunded
+ORD-5543,C1311,2025-02-20,Notebook Pack,Stationery,5,499,Completed
+ORD-5544,C1111,2025-04-21,Desk Lamp,Furniture,1,1499,Failed
+ORD-5545,C1134,2025-07-24,Monitor 27in,Electronics,5,18499,Failed
+ORD-5546,C1376,2025-11-27,Printer A4,Electronics,2,12999,Failed
+ORD-5547,C1079,2025-07-14,Filing Cabinet,Furniture,5,11999,Pending
+ORD-5548,C1281,2025-02-15,Office Chair,Furniture,3,8999,Failed
+ORD-5549,C1006,2025-04-24,Keyboard Mech,Electronics,2,4999,Completed
+ORD-5550,C1302,2025-09-28,Office Chair,Furniture,2,8999,Failed
+ORD-5551,C1088,2025-04-03,Headphones,Electronics,3,3499,Refunded
+ORD-5552,C1366,2025-07-13,Water Bottle,Stationery,5,999999,Failed
+ORD-5553,C1312,13/08/2025,Laptop Pro 14,Electronics,3,64999,Refunded
+ORD-5554,C1368,2025-06-06,Headphones,Electronics,3,3499,Completed
+ORD-5555,C1325,2025-02-17,Keyboard Mech,Electronics,4,4999,Completed
+ORD-5556,C1006,18/09/2025,Office Chair,Furniture,3,8999,Pending
+ORD-5557,C1273,2025-11-12,Water Bottle,Stationery,4,799,Completed
+ORD-5558,C1379,2025-09-28,Printer A4,Electronics,5,12999,Completed
+ORD-5559,C1392,2025-02-08,Filing Cabinet,Furniture,4,11999,Pending
+ORD-5560,C1195,23/06/2025,Headphones,Electronics,3,3499,Pending
+ORD-5561,C1136,2025-10-19,Headphones,Electronics,1,3499,Failed
+ORD-5562,C1250,,Headphones,Electronics,1,3499,Refunded
+ORD-5563,C1096,,Notebook Pack,Stationery,3,999999,Refunded
+ORD-5564,C1079,2025-01-04,Water Bottle,Stationery,2,799,Failed
+ORD-5565,C1220,2025-05-18,Desk Lamp,Furniture,4,1499,Refunded
+ORD-5566,C1003,2025-04-12,Water Bottle,Stationery,2,799,Failed
+ORD-5567,C1017,03/09/2025,Laptop Pro 14,Electronics,2,64999,Failed
+ORD-5568,C1350,2025-07-24,Office Chair,Furniture,4,8999,Refunded
+ORD-5569,C1065,2025-05-02,Monitor 27in,Electronics,1,18499,Failed
+ORD-5570,C1149,2025-08-08,Printer A4,Electronics,5,12999,Pending
+ORD-5571,C1135,2025-08-08,Headphones,Electronics,2,3499,Completed
+ORD-5572,C1303,2025-03-03,Headphones,Electronics,5,3499,Completed
+ORD-5573,C1316,2025-07-14,Keyboard Mech,Electronics,2,4999,Failed
+ORD-5574,C1262,2026-12-12,Desk Lamp,Furniture,2,1499,Failed
+ORD-5575,C1127,31-02-2025,Notebook Pack,Stationery,3,499,Completed
+ORD-5576,C1147,2025-02-21,Laptop Pro 14,Electronics,1,64999,Failed
+ORD-5577,C9565,2025-03-08,Water Bottle,Stationery,3,799,Failed
+ORD-5578,C1142,2025-02-24,Filing Cabinet,Furniture,5,11999,Completed
+ORD-5579,C1098,2025-02-20,Laptop Pro 14,Electronics,5,64999,Failed
+ORD-5580,C1370,2025-08-03,Keyboard Mech,Electronics,4,4999,Failed
+ORD-5581,C1368,2025-09-05,Headphones,Electronics,3,3499,Completed
+ORD-5582,C1149,2025-04-08,Monitor 27in,Electronics,5,18499,Refunded
+ORD-5583,C1085,2025-10-15,Water Bottle,Stationery,5,799,Refunded
+ORD-5584,C1112,,Filing Cabinet,Furniture,3,999999,Refunded
+ORD-5585,C1152,2025-03-29,Headphones,Electronics,5,3499,Pending
+ORD-5586,C1143,2025-01-27,Keyboard Mech,Electronics,1,4999,Pending
+ORD-5587,C1324,12/02/2025,Desk Lamp,Furniture,5,1499,Failed
+ORD-5588,C1030,,Monitor 27in,Electronics,4,18499,Failed
+ORD-5589,C1276,2025-10-26,Desk Lamp,Furniture,3,1499,Refunded
+ORD-5590,C1113,19/11/2025,Keyboard Mech,Electronics,5,4999,Refunded
+ORD-5591,C1189,2025-09-11,Monitor 27in,Electronics,4,18499,Pending
+ORD-5592,C1093,,Monitor 27in,Electronics,2,18499,Pending
+ORD-5593,C1074,27/11/2025,Monitor 27in,Electronics,4,18499,Completed
+ORD-5594,C1309,26/02/2025,Headphones,Electronics,2,3499,Completed
+ORD-5595,C1322,05/01/2025,Monitor 27in,Electronics,2,18499,Completed
+ORD-5596,C1072,16/08/2025,Headphones,Electronics,3,3499,Failed
+ORD-5597,C1355,11/01/2025,Notebook Pack,Stationery,4,499,Completed
+ORD-5598,C1213,2025-01-13,Headphones,Electronics,3,3499,Refunded
+ORD-5599,C1351,2025-02-27,Monitor 27in,Electronics,3,18499,Completed
+ORD-5600,C1040,13/02/2025,Desk Lamp,Furniture,1,1499,Pending
+ORD-5601,C1348,2025-06-04,Monitor 27in,Electronics,4,18499,Failed
+ORD-5602,C1189,2025-02-09,Notebook Pack,Stationery,1,499,Pending
+ORD-5603,C1245,07/08/2025,Monitor 27in,Electronics,3,18499,Failed
+ORD-5604,C1393,2025-08-06,Monitor 27in,Electronics,1,18499,Refunded
+ORD-5605,C1126,2025-10-03,Filing Cabinet,Furniture,3,11999,Pending
+ORD-5606,C1296,2025-04-23,Printer A4,Electronics,1,12999,Pending
+ORD-5607,C1186,2025-02-26,Notebook Pack,Stationery,1,499,Failed
+ORD-5608,C1283,2025-05-05,Notebook Pack,Stationery,2,499,Pending
+ORD-5609,C1074,,Laptop Pro 14,Electronics,2,64999,Refunded
+ORD-5610,C1038,2025-03-22,Notebook Pack,Stationery,1,499,Failed
+ORD-5611,C1077,2025-03-13,Monitor 27in,Electronics,1,0,Failed
+ORD-5612,C1331,2025-03-21,Water Bottle,Stationery,4,799,Completed
+ORD-5613,C1349,13/05/2025,Filing Cabinet,Furniture,2,0,Failed
+ORD-5614,C1048,2025-03-06,Desk Lamp,Furniture,4,1499,Refunded
+ORD-5615,C1382,09/02/2025,Filing Cabinet,Furniture,1,11999,Refunded
+ORD-5616,C1195,2025-11-28,Water Bottle,Stationery,3,799,Failed
+ORD-5617,C9288,2025-02-24,Office Chair,Furniture,1,8999,Completed
+ORD-5618,C1017,2025-10-19,Keyboard Mech,Electronics,2,4999,Refunded
+ORD-5619,C1005,2025-07-23,Laptop Pro 14,Electronics,1,64999,Failed
+ORD-5620,C1050,2025-09-15,Printer A4,Electronics,3,12999,Pending
+ORD-5621,C1020,2025-08-26,Laptop Pro 14,Electronics,5,64999,Completed
+ORD-5622,C1394,2025-09-14,Desk Lamp,Furniture,2,1499,Failed
+ORD-5623,C1221,2025-07-18,Water Bottle,Stationery,2,799,Completed
+ORD-5624,C1008,08/10/2025,Monitor 27in,Electronics,5,18499,Completed
+ORD-5625,C1152,2025-07-06,Water Bottle,Stationery,1,799,Completed
+ORD-5626,C1132,13/03/2025,Monitor 27in,Electronics,4,18499,Refunded
+ORD-5627,C1318,2025-07-07,Laptop Pro 14,Electronics,3,64999,Failed
+ORD-5628,C1135,2025-01-22,Notebook Pack,Stationery,1,499,Completed
+ORD-5629,C1082,2025-04-25,Desk Lamp,Furniture,-2,1499,Refunded
+ORD-5630,C1239,25/02/2025,Office Chair,Furniture,3,8999,Refunded
+ORD-5631,C1176,2025-09-01,Printer A4,Electronics,2,12999,Refunded
+ORD-5632,C1328,2025-11-04,Laptop Pro 14,Electronics,5,64999,Completed
+ORD-5633,C1109,2025-08-05,Notebook Pack,Stationery,4,499,Pending
+ORD-5634,C1153,2025-08-03,Office Chair,Furniture,2,8999,Failed
+ORD-5635,C1176,2025-04-12,Monitor 27in,Electronics,1,18499,Refunded
+ORD-5636,C1357,2025-10-20,Water Bottle,Stationery,4,799,Completed
+ORD-5637,C1297,2025-06-12,Headphones,Electronics,5,3499,Refunded
+ORD-5638,C1346,02/01/2025,Monitor 27in,Electronics,4,18499,Pending
+ORD-5639,C1097,2025-03-27,Water Bottle,Stationery,5,799,Pending
+ORD-5640,C1296,2025-07-06,Notebook Pack,Stationery,2,499,Failed
+ORD-5641,C1234,2025-10-05,Headphones,Electronics,1,3499,Failed
+ORD-5642,C1284,2025-07-15,Office Chair,Furniture,2,8999,Refunded
+ORD-5643,C1051,2025-02-23,Keyboard Mech,Electronics,5,4999,Completed
+ORD-5644,C1320,2025-08-16,Filing Cabinet,Furniture,4,11999,Completed
+ORD-5645,C1283,29/08/2025,Keyboard Mech,Electronics,4,4999,Failed
+ORD-5646,C1380,2025-04-25,Water Bottle,Stationery,4,799,Failed
+ORD-5647,C1213,,Keyboard Mech,Electronics,3,4999,Refunded
+ORD-5648,C1266,2025-06-21,Laptop Pro 14,Electronics,0,64999,Refunded
+ORD-5649,C1330,2027-02-02,Desk Lamp,Furniture,5,1499,Refunded
+ORD-5650,C1163,2025-02-20,Monitor 27in,Electronics,4,18499,Pending
+ORD-5651,C1391,2025-10-11,Headphones,Electronics,1,3499,Failed
+ORD-5652,C1322,2025-11-13,Desk Lamp,Furniture,1,1499,Completed
+ORD-5653,C1233,2025-04-06,Filing Cabinet,Furniture,99,11999,Pending
+ORD-5654,C1400,2025-05-14,Keyboard Mech,Electronics,2,4999,Failed
+ORD-5655,C1297,2025-11-02,Office Chair,Furniture,2,8999,Pending
+ORD-5656,C1254,2025-04-17,Keyboard Mech,Electronics,3,4999,Refunded
+ORD-5657,C1040,2025-06-10,Laptop Pro 14,Electronics,4,64999,Refunded
+ORD-5658,C1338,2025-01-17,Monitor 27in,Electronics,2,18499,Failed
+ORD-5659,C1003,2025-03-04,Notebook Pack,Stationery,4,499,Completed
+ORD-5660,C1111,2025-04-22,Headphones,Electronics,1,3499,Pending
+ORD-5661,C1138,2025-02-17,Desk Lamp,Furniture,1,1499,Failed
+ORD-5662,C1099,24/05/2025,Water Bottle,Stationery,4,799,Completed
+ORD-5663,C1370,2025-08-05,Filing Cabinet,Furniture,5,11999,Failed
+ORD-5664,C1103,20/11/2025,Notebook Pack,Stationery,5,499,Refunded
+ORD-5665,C1210,27/11/2025,Monitor 27in,Electronics,1,18499,Failed
+ORD-5666,C1220,2025-02-07,Printer A4,Electronics,1,12999,Failed
+ORD-5667,C1164,2025-04-20,Notebook Pack,Stationery,2,499,Failed
+ORD-5668,C1109,2025-05-23,Desk Lamp,Furniture,5,1499,Completed
+ORD-5669,C1164,31-02-2025,Filing Cabinet,Furniture,4,11999,Refunded
+ORD-5670,C1064,2025-10-30,Water Bottle,Stationery,1,799,Completed
+ORD-5671,C1003,2025-07-26,Keyboard Mech,Electronics,1,4999,Completed
+ORD-5672,C1213,2025-06-27,Notebook Pack,Stationery,1,499,Failed
+ORD-5673,C1233,04/03/2025,Water Bottle,Stationery,5,799,Completed
+ORD-5674,C1166,2025-04-26,Laptop Pro 14,Electronics,2,-100,Pending
+ORD-5675,C1027,2025-02-26,Notebook Pack,Stationery,5,499,Failed
+ORD-5676,C1195,2025-03-12,Office Chair,Furniture,3,8999,Completed
+ORD-5677,C1212,2025-09-25,Monitor 27in,Electronics,3,18499,Refunded
+ORD-5678,C1116,2025-02-12,Water Bottle,Stationery,3,799,Pending
+ORD-5679,C9221,2025-07-17,Desk Lamp,Furniture,1,1499,Completed
+ORD-5680,C1264,2025-06-09,Notebook Pack,Stationery,2,499,Pending
+ORD-5681,C1187,2025-11-14,Headphones,Electronics,1,3499,Refunded
+ORD-5682,C1158,2025-02-22,Desk Lamp,Furniture,1,1499,Completed
+ORD-5683,C1015,2025-06-30,Office Chair,Furniture,0,8999,Completed
+ORD-5684,C1221,2026-12-22,Notebook Pack,Stationery,4,499,Failed
+ORD-5685,C1217,2025-04-01,Office Chair,Furniture,1,8999,Refunded
+ORD-5686,C1128,28/01/2025,Headphones,Electronics,4,3499,Failed
+ORD-5687,C1318,2025-07-21,Desk Lamp,Furniture,1,1499,Failed
+ORD-5688,C1327,2025-01-02,Water Bottle,Stationery,2,799,Refunded
+ORD-5689,C1086,14/03/2025,Keyboard Mech,Electronics,2,4999,Refunded
+ORD-5690,C1088,2025-11-01,Printer A4,Electronics,0,12999,Refunded
+ORD-5691,C1057,,Filing Cabinet,Furniture,1,11999,Failed
+ORD-5692,C1397,2025-06-21,Desk Lamp,Furniture,5,1499,Failed
+ORD-5693,C9361,20/06/2025,Headphones,Electronics,3,3499,Refunded
+ORD-5694,C1011,2025-04-23,Office Chair,Furniture,3,8999,Pending
+ORD-5695,C1357,2025-02-15,Notebook Pack,Stationery,4,499,Refunded
+ORD-5696,C1231,2025-03-31,Office Chair,Furniture,3,8999,Failed
+ORD-5697,C1142,31-02-2025,Notebook Pack,Stationery,4,499,Failed
+ORD-5698,C1178,13/09/2025,Filing Cabinet,Furniture,1,11999,Pending
+ORD-5699,C1286,2025-05-28,Water Bottle,Stationery,2,799,Failed
+ORD-5700,C1304,2025-01-03,Laptop Pro 14,Electronics,4,64999,Completed
+ORD-5701,C1258,21/03/2025,Laptop Pro 14,Electronics,3,64999,Failed
+ORD-5702,C1149,2025-07-01,Monitor 27in,Electronics,2,18499,Refunded
+ORD-5703,C1134,2025-03-30,Printer A4,Electronics,4,12999,Failed
+ORD-5704,C1070,2025-06-06,Filing Cabinet,Furniture,2,11999,Refunded
+ORD-5705,C1224,2025-06-10,Headphones,Electronics,2,3499,Failed
+ORD-5706,C1211,14/01/2025,Water Bottle,Stationery,3,799,Refunded
+ORD-5707,C1125,2025-11-14,Office Chair,Furniture,2,8999,Failed
+ORD-5708,C1237,24/08/2025,Laptop Pro 14,Electronics,4,64999,Completed
+ORD-5709,C1171,2025-10-17,Laptop Pro 14,Electronics,3,64999,Failed
+ORD-5710,C1379,2025-09-22,Laptop Pro 14,Electronics,1,64999,Refunded
+ORD-5711,C1080,04/01/2025,Monitor 27in,Electronics,2,18499,Pending
+ORD-5712,C1267,2025-08-31,Office Chair,Furniture,99,8999,Refunded
+ORD-5713,C1248,2025-10-07,Printer A4,Electronics,1,12999,Refunded
+ORD-5714,C1095,2025-05-04,Filing Cabinet,Furniture,1,11999,Pending
+ORD-5715,C1302,2025-07-20,Water Bottle,Stationery,4,799,Completed
+ORD-5716,C1146,2025-01-06,Water Bottle,Stationery,4,799,Completed
+ORD-5717,C1072,2025-05-22,Filing Cabinet,Furniture,4,11999,Pending
+ORD-5718,C1179,2025-09-20,Notebook Pack,Stationery,5,499,Pending
+ORD-5719,C1072,05/06/2025,Notebook Pack,Stationery,5,499,Completed
+ORD-5720,C1093,2025-12-04,Water Bottle,Stationery,4,799,Pending
+ORD-5721,C1317,2026-12-06,Notebook Pack,Stationery,5,499,Pending
+ORD-5722,C1348,2025-05-02,Desk Lamp,Furniture,1,1499,Pending
+ORD-5723,C1129,2025-02-07,Printer A4,Electronics,4,12999,Failed
+ORD-5724,C1358,2025-11-23,Filing Cabinet,Furniture,1,11999,Pending
+ORD-5725,C1116,28/09/2025,Desk Lamp,Furniture,3,1499,Pending
+ORD-5726,C1018,2025-07-04,Office Chair,Furniture,99,8999,Completed
+ORD-5727,C1373,2025-04-17,Notebook Pack,Stationery,2,499,Refunded
+ORD-5728,C1071,2025-11-17,Headphones,Electronics,3,3499,Completed
+ORD-5729,C1052,2025-11-04,Filing Cabinet,Furniture,1,11999,Completed
+ORD-5730,C1361,22/03/2025,Desk Lamp,Furniture,3,1499,Completed
+ORD-5731,C1313,2025-01-30,Headphones,Electronics,5,3499,Completed
+ORD-5732,C9346,2025-04-13,Filing Cabinet,Furniture,4,11999,Completed
+ORD-5733,C1388,2025-05-01,Monitor 27in,Electronics,2,18499,Completed
+ORD-5734,C1314,03/09/2025,Notebook Pack,Stationery,1,499,Failed
+ORD-5735,C1333,2025-04-27,Laptop Pro 14,Electronics,1,64999,Completed
+ORD-5736,C1350,,Laptop Pro 14,Electronics,2,64999,Refunded
+ORD-5737,C1221,2025-03-01,Laptop Pro 14,Electronics,4,64999,Failed
+ORD-5738,C1122,2025-04-27,Notebook Pack,Stationery,2,499,Completed
+ORD-5739,C1065,2025-06-10,Laptop Pro 14,Electronics,2,64999,Pending
+ORD-5740,C1063,2025-10-06,Keyboard Mech,Electronics,2,4999,Failed
+ORD-5741,C1400,2025-05-06,Desk Lamp,Furniture,4,1499,Failed
+ORD-5742,C1211,2025-05-24,Notebook Pack,Stationery,5,499,Pending
+ORD-5743,C1063,2025-03-14,Headphones,Electronics,2,3499,Pending
+ORD-5744,C1139,2025-02-13,Water Bottle,Stationery,4,-100,Refunded
+ORD-5745,C1023,2025-12-04,Water Bottle,Stationery,1,799,Completed
+ORD-5746,C1014,22/06/2025,Keyboard Mech,Electronics,1,4999,Failed
+ORD-5747,C1319,30/01/2025,Filing Cabinet,Furniture,2,11999,Refunded
+ORD-5748,C1291,2025-07-15,Keyboard Mech,Electronics,5,4999,Pending
+ORD-5749,C1141,2025-10-05,Monitor 27in,Electronics,1,18499,Refunded
+ORD-5750,C1129,2025-11-08,Laptop Pro 14,Electronics,5,64999,Failed
+ORD-5751,C1228,2025-08-27,Filing Cabinet,Furniture,3,11999,Failed
+ORD-5752,C1041,10/06/2025,Water Bottle,Stationery,5,799,Refunded
+ORD-5753,C1254,17/03/2025,Monitor 27in,Electronics,3,18499,Completed
+ORD-5754,C1260,2025-01-22,Desk Lamp,Furniture,1,1499,Pending
+ORD-5755,C1277,2025-06-29,Laptop Pro 14,Electronics,3,0,Refunded
+ORD-5756,C1293,2025-08-01,Office Chair,Furniture,5,8999,Refunded
+ORD-5757,C1172,2025-07-11,Keyboard Mech,Electronics,99,4999,Failed
+ORD-5758,C1077,,Filing Cabinet,Furniture,1,11999,Pending
+ORD-5759,C1298,13/07/2025,Notebook Pack,Stationery,5,499,Completed
+ORD-5760,C1040,2025-10-17,Monitor 27in,Electronics,4,18499,Refunded
+ORD-5761,C1027,2025-09-24,Headphones,Electronics,1,3499,Failed
+ORD-5762,C1125,2025-04-29,Desk Lamp,Furniture,5,1499,Completed
+ORD-5763,C1186,09/02/2025,Desk Lamp,Furniture,4,1499,Refunded
+ORD-5764,C1292,2025-10-03,Filing Cabinet,Furniture,2,11999,Refunded
+ORD-5765,C1175,2025-08-04,Filing Cabinet,Furniture,2,11999,Pending
+ORD-5766,C1093,,Filing Cabinet,Furniture,4,11999,Completed
+ORD-5767,C1241,18/01/2025,Printer A4,Electronics,3,12999,Completed
+ORD-5768,C1199,2025-07-25,Monitor 27in,Electronics,1,18499,Pending
+ORD-5769,C1173,2025-01-24,Keyboard Mech,Electronics,1,4999,Failed
+ORD-5770,C1224,2025-03-10,Water Bottle,Stationery,4,799,Completed
+ORD-5771,C1333,2025-04-01,Monitor 27in,Electronics,1,18499,Failed
+ORD-5772,C1289,18/09/2025,Office Chair,Furniture,2,8999,Refunded
+ORD-5773,C1074,2025-04-18,Keyboard Mech,Electronics,3,4999,Failed
+ORD-5774,C1085,2025-08-13,Filing Cabinet,Furniture,5,11999,Pending
+ORD-5775,C1119,2025-04-16,Keyboard Mech,Electronics,3,4999,Pending
+ORD-5776,C1277,08/09/2025,Laptop Pro 14,Electronics,5,64999,Completed
+ORD-5777,C1219,2025-08-21,Notebook Pack,Stationery,2,499,Completed
+ORD-5778,C1045,2025-12-09,Office Chair,Furniture,4,8999,Failed
+ORD-5779,C1260,2025-09-20,Office Chair,Furniture,2,8999,Completed
+ORD-5780,C1267,05/12/2025,Notebook Pack,Stationery,1,499,Completed
+ORD-5781,C1113,2025-03-19,Laptop Pro 14,Electronics,2,64999,Pending
+ORD-5782,C1046,2025-04-20,Water Bottle,Stationery,3,799,Completed
+ORD-5783,C1020,2025-07-14,Water Bottle,Stationery,5,799,Pending
+ORD-5784,C1154,2025-12-09,Notebook Pack,Stationery,4,499,Refunded
+ORD-5785,C1113,2025-05-28,Filing Cabinet,Furniture,3,11999,Refunded
+ORD-5786,C1238,2025-06-27,Notebook Pack,Stationery,2,499,Pending
+ORD-5787,C1015,2025-07-29,Water Bottle,Stationery,4,799,Failed
+ORD-5788,C1218,2025-05-18,Keyboard Mech,Electronics,3,4999,Pending
+ORD-5789,C1294,2025-11-17,Notebook Pack,Stationery,1,499,Failed
+ORD-5790,C1011,20/06/2025,Monitor 27in,Electronics,5,18499,Completed
+ORD-5791,C1081,2025-04-28,Laptop Pro 14,Electronics,5,64999,Pending
+ORD-5792,C1128,31-02-2025,Notebook Pack,Stationery,3,499,Completed
+ORD-5793,C1022,2025-04-28,Headphones,Electronics,1,3499,Pending
+ORD-5794,C1194,19/05/2025,Laptop Pro 14,Electronics,3,64999,Completed
+ORD-5795,C9760,06/11/2025,Office Chair,Furniture,5,8999,Completed
+ORD-5796,C1160,2025-01-12,Filing Cabinet,Furniture,4,11999,Refunded
+ORD-5797,C1242,24/04/2025,Desk Lamp,Furniture,1,1499,Failed
+ORD-5798,C1126,21/07/2025,Water Bottle,Stationery,3,799,Completed
+ORD-5799,C1229,2025-11-26,Water Bottle,Stationery,2,-100,Pending
+ORD-5800,C1251,2025-07-26,Office Chair,Furniture,1,8999,Refunded
+ORD-5801,C1253,22/06/2025,Headphones,Electronics,5,3499,Completed
+ORD-5802,C1138,2025-09-08,Notebook Pack,Stationery,5,499,Failed
+ORD-5803,C1285,11/02/2025,Desk Lamp,Furniture,3,1499,Refunded
+ORD-5804,C1384,2025-02-28,Office Chair,Furniture,4,999999,Refunded
+ORD-5805,C1072,2025-07-24,Water Bottle,Stationery,2,799,Completed
+ORD-5806,C1139,2025-07-10,Printer A4,Electronics,3,12999,Pending
+ORD-5807,C1315,2025-11-06,Monitor 27in,Electronics,3,18499,Refunded
+ORD-5808,C1070,2025-08-31,Desk Lamp,Furniture,3,1499,Refunded
+ORD-5809,C1003,2025-02-18,Monitor 27in,Electronics,2,18499,Failed
+ORD-5810,C1035,2025-04-26,Office Chair,Furniture,1,8999,Completed
+ORD-5811,C1219,2025-11-16,Desk Lamp,Furniture,3,1499,Failed
+ORD-5812,C1304,2025-05-24,Headphones,Electronics,5,3499,Completed
+ORD-5813,C1170,2025-11-06,Monitor 27in,Electronics,5,18499,Refunded
+ORD-5814,C1047,2025-03-15,Desk Lamp,Furniture,-2,1499,Completed
+ORD-5815,C1262,2025-08-30,Notebook Pack,Stationery,1,499,Completed
+ORD-5816,C1362,2025-09-25,Desk Lamp,Furniture,5,1499,Completed
+ORD-5817,C1143,2025-10-14,Filing Cabinet,Furniture,2,11999,Failed
+ORD-5818,C9374,2025-12-10,Office Chair,Furniture,5,8999,Refunded
+ORD-5819,C1098,2025-01-06,Desk Lamp,Furniture,5,1499,Failed
+ORD-5820,C1189,2025-01-07,Headphones,Electronics,0,3499,Completed
+ORD-5821,C1361,20/10/2025,Keyboard Mech,Electronics,4,4999,Refunded
+ORD-5822,C1332,2025-01-20,Filing Cabinet,Furniture,4,11999,Pending
+ORD-5823,C1062,2025-02-01,Monitor 27in,Electronics,2,18499,Failed
+ORD-5824,C1345,28/03/2025,Desk Lamp,Furniture,5,1499,Failed
+ORD-5825,C1342,2027-01-26,Headphones,Electronics,1,3499,Pending
+ORD-5826,C1312,2025-03-30,Keyboard Mech,Electronics,1,4999,Completed
+ORD-5827,C1239,17/10/2025,Keyboard Mech,Electronics,3,4999,Completed
+ORD-5828,C1163,2025-03-28,Office Chair,Furniture,1,8999,Pending
+ORD-5829,C1127,2025-04-08,Notebook Pack,Stationery,4,499,Pending
+ORD-5830,C1143,26/04/2025,Keyboard Mech,Electronics,1,4999,Failed
+ORD-5831,C1226,2025-10-24,Desk Lamp,Furniture,2,1499,Refunded
+ORD-5832,C1080,2025-08-11,Monitor 27in,Electronics,1,18499,Failed
+ORD-5833,C1381,2025-04-18,Desk Lamp,Furniture,3,1499,Refunded
+ORD-5834,C1324,2025-10-28,Keyboard Mech,Electronics,1,4999,Refunded
+ORD-5835,C1184,,Filing Cabinet,Furniture,1,11999,Refunded
+ORD-5836,C1096,2025-08-28,Water Bottle,Stationery,3,799,Completed
+ORD-5837,C1223,2025-05-05,Water Bottle,Stationery,5,799,Failed
+ORD-5838,C1021,2025-09-17,Filing Cabinet,Furniture,3,11999,Refunded
+ORD-5839,C1086,2025-09-26,Keyboard Mech,Electronics,5,999999,Pending
+ORD-5840,C1047,2025-06-27,Monitor 27in,Electronics,3,18499,Pending
+ORD-5841,C1089,01/05/2025,Water Bottle,Stationery,1,799,Refunded
+ORD-5842,C1398,2025-06-26,Office Chair,Furniture,2,8999,Refunded
+ORD-5843,C1362,2025-07-18,Desk Lamp,Furniture,4,1499,Pending
+ORD-5844,C1374,2025-10-01,Printer A4,Electronics,3,12999,Refunded
+ORD-5845,C1394,14/09/2025,Filing Cabinet,Furniture,1,11999,Refunded
+ORD-5846,C1109,2025-07-16,Office Chair,Furniture,2,8999,Refunded
+ORD-5847,C9981,2025-04-02,Monitor 27in,Electronics,3,18499,Completed
+ORD-5848,C1336,2025-01-07,Water Bottle,Stationery,1,799,Pending
+ORD-5849,C1249,2025-08-05,Filing Cabinet,Furniture,5,11999,Failed
+ORD-5850,C1231,21/06/2025,Printer A4,Electronics,3,12999,Failed
+ORD-5851,C1197,2025-01-04,Office Chair,Furniture,2,8999,Failed
+ORD-5852,C1233,2025-01-21,Desk Lamp,Furniture,5,1499,Refunded
+ORD-5853,C1190,2025-06-01,Water Bottle,Stationery,3,799,Completed
+ORD-5854,C1009,2025-01-19,Headphones,Electronics,3,3499,Failed
+ORD-5855,C1044,2025-03-16,Laptop Pro 14,Electronics,5,64999,Refunded
+ORD-5856,C1125,2025-09-26,Keyboard Mech,Electronics,3,4999,Completed
+ORD-5857,C1371,2025-07-15,Office Chair,Furniture,3,8999,Completed
+ORD-5858,C1132,10/02/2025,Notebook Pack,Stationery,3,999999,Refunded
+ORD-5859,C1316,2025-05-05,Office Chair,Furniture,2,8999,Completed
+ORD-5860,C1224,2025-04-06,Notebook Pack,Stationery,5,499,Completed
+ORD-5861,C9212,,Filing Cabinet,Furniture,4,11999,Refunded
+ORD-5862,C1326,2025-01-10,Monitor 27in,Electronics,3,18499,Pending
+ORD-5863,C1236,2025-06-18,Office Chair,Furniture,5,8999,Refunded
+ORD-5864,C1228,2025-09-13,Headphones,Electronics,1,3499,Pending
+ORD-5865,C1293,15/10/2025,Printer A4,Electronics,3,12999,Completed
+ORD-5866,C1162,2025-03-21,Desk Lamp,Furniture,5,1499,Pending
+ORD-5867,C9996,09/09/2025,Filing Cabinet,Furniture,3,11999,Refunded
+ORD-5868,C1064,2025-02-26,Headphones,Electronics,2,3499,Pending
+ORD-5869,C1112,2025-06-13,Monitor 27in,Electronics,4,18499,Completed
+ORD-5870,C1207,2025-08-19,Notebook Pack,Stationery,5,499,Pending
+ORD-5871,C1336,2025-07-16,Printer A4,Electronics,0,12999,Refunded
+ORD-5872,C1071,2025-02-11,Printer A4,Electronics,4,-100,Refunded
+ORD-5873,C1321,2025-07-09,Laptop Pro 14,Electronics,3,64999,Refunded
+ORD-5874,C1083,2025-05-03,Headphones,Electronics,5,3499,Pending
+ORD-5875,C1106,2025-11-05,Notebook Pack,Stationery,2,499,Pending
+ORD-5876,C1310,2025-03-23,Monitor 27in,Electronics,4,18499,Completed
+ORD-5877,C1267,2025-02-06,Laptop Pro 14,Electronics,1,64999,Failed
+ORD-5878,C1274,2025-01-31,Headphones,Electronics,1,3499,Refunded
+ORD-5879,C1323,2025-03-05,Laptop Pro 14,Electronics,3,64999,Failed
+ORD-5880,C1337,2025-09-05,Filing Cabinet,Furniture,1,11999,Completed
+ORD-5881,C1386,2025-06-01,Notebook Pack,Stationery,1,499,Failed
+ORD-5882,C1390,2025-01-14,Water Bottle,Stationery,3,799,Failed
+ORD-5883,C1367,2025-09-01,Filing Cabinet,Furniture,3,11999,Failed
+ORD-5884,C1197,2025-04-19,Monitor 27in,Electronics,2,18499,Pending
+ORD-5885,C1382,2025-09-02,Filing Cabinet,Furniture,1,11999,Pending
+ORD-5886,C1268,2025-09-06,Notebook Pack,Stationery,2,499,Refunded
+ORD-5887,C1176,2025-03-18,Monitor 27in,Electronics,4,-100,Completed
+ORD-5888,C1327,26/09/2025,Desk Lamp,Furniture,3,1499,Pending
+ORD-5889,C1169,01/10/2025,Notebook Pack,Stationery,1,499,Completed
+ORD-5890,C1132,30/11/2025,Laptop Pro 14,Electronics,4,64999,Pending
+ORD-5891,C1283,02/02/2025,Water Bottle,Stationery,2,799,Pending
+ORD-5892,C1300,2025-02-20,Headphones,Electronics,3,3499,Completed
+ORD-5893,C1043,2025-10-29,Notebook Pack,Stationery,1,499,Refunded
+ORD-5894,C1058,2025-11-26,Keyboard Mech,Electronics,0,4999,Refunded
+ORD-5895,C1253,2025-09-05,Laptop Pro 14,Electronics,3,64999,Failed
+ORD-5896,C1288,27/02/2025,Keyboard Mech,Electronics,5,4999,Pending
+ORD-5897,C1241,2025-08-10,Water Bottle,Stationery,1,799,Completed
+ORD-5898,C1094,2025-04-29,Water Bottle,Stationery,3,799,Failed
+ORD-5899,C1313,2025-06-15,Notebook Pack,Stationery,5,499,Refunded
+ORD-5900,C1265,2025-08-02,Monitor 27in,Electronics,2,18499,Failed
+ORD-5901,C1156,01/07/2025,Desk Lamp,Furniture,3,1499,Failed
+ORD-5902,C9962,2025-07-29,Water Bottle,Stationery,3,799,Pending
+ORD-5903,C1339,2025-07-11,Water Bottle,Stationery,99,799,Refunded
+ORD-5904,C1111,2025-05-21,Printer A4,Electronics,3,12999,Pending
+ORD-5905,C1304,2025-01-24,Monitor 27in,Electronics,3,18499,Refunded
+ORD-5906,C1193,2026-12-26,Water Bottle,Stationery,2,799,Failed
+ORD-5907,C1242,16/06/2025,Headphones,Electronics,3,3499,Refunded
+ORD-5908,C1288,2025-10-21,Monitor 27in,Electronics,2,18499,Failed
+ORD-5909,C1072,2027-01-24,Headphones,Electronics,5,3499,Failed
+ORD-5910,C1165,2025-06-20,Notebook Pack,Stationery,4,499,Failed
+ORD-5911,C1329,2025-09-07,Keyboard Mech,Electronics,5,-100,Completed
+ORD-5912,C1259,2025-10-03,Headphones,Electronics,0,3499,Failed
+ORD-5913,C1400,20/09/2025,Office Chair,Furniture,1,8999,Completed
+ORD-5914,C1385,2025-05-22,Filing Cabinet,Furniture,4,11999,Pending
+ORD-5915,C1233,10/08/2025,Notebook Pack,Stationery,1,499,Refunded
+ORD-5916,C1166,2025-04-25,Filing Cabinet,Furniture,0,-100,Failed
+ORD-5917,C1295,2025-10-23,Headphones,Electronics,4,3499,Pending
+ORD-5918,C1021,2025-02-05,Desk Lamp,Furniture,3,999999,Failed
+ORD-5919,C1139,2025-07-01,Desk Lamp,Furniture,2,1499,Refunded
+ORD-5920,C1107,2025-07-24,Office Chair,Furniture,99,8999,Refunded
+ORD-5921,C1297,2025-04-18,Filing Cabinet,Furniture,1,11999,Refunded
+ORD-5922,C1098,2025-09-17,Filing Cabinet,Furniture,3,11999,Failed
+ORD-5923,C1216,2025-07-01,Headphones,Electronics,1,0,Failed
+ORD-5924,C1118,26/11/2025,Office Chair,Furniture,4,8999,Refunded
+ORD-5925,C1024,2025-10-17,Laptop Pro 14,Electronics,3,64999,Pending
+ORD-5926,C1108,2025-07-10,Monitor 27in,Electronics,4,18499,Pending
+ORD-5927,C1078,2025-04-03,Printer A4,Electronics,2,12999,Completed
+ORD-5928,C1321,2025-11-15,Monitor 27in,Electronics,1,18499,Completed
+ORD-5929,C1209,2025-11-03,Notebook Pack,Stationery,1,-100,Pending
+ORD-5930,C1034,01/08/2025,Monitor 27in,Electronics,-2,18499,Refunded
+ORD-5931,C1241,2025-06-15,Monitor 27in,Electronics,5,0,Failed
+ORD-5932,C1293,08/03/2025,Filing Cabinet,Furniture,1,11999,Pending
+ORD-5933,C1145,2025-04-26,Desk Lamp,Furniture,1,1499,Failed
+ORD-5934,C1296,2025-03-09,Notebook Pack,Stationery,4,499,Failed
+ORD-5935,C1383,2025-01-25,Monitor 27in,Electronics,5,18499,Pending
+ORD-5936,C1122,2025-10-20,Laptop Pro 14,Electronics,2,64999,Failed
+ORD-5937,C1233,2025-03-02,Desk Lamp,Furniture,5,1499,Failed
+ORD-5938,C1250,2025-02-19,Notebook Pack,Stationery,2,499,Failed
+ORD-5939,C9556,27/04/2025,Headphones,Electronics,3,3499,Completed
+ORD-5940,C1178,12/02/2025,Office Chair,Furniture,5,8999,Pending
+ORD-5941,C1114,2025-07-01,Printer A4,Electronics,5,12999,Pending
+ORD-5942,C1186,2025-09-29,Filing Cabinet,Furniture,5,11999,Pending
+ORD-5943,C1116,2025-03-19,Office Chair,Furniture,2,8999,Refunded
+ORD-5944,C1206,04/08/2025,Desk Lamp,Furniture,3,1499,Refunded
+ORD-5945,C1039,2025-06-09,Notebook Pack,Stationery,2,499,Completed
+ORD-5946,C1083,2025-05-05,Laptop Pro 14,Electronics,4,64999,Pending
+ORD-5947,C1180,2025-05-22,Printer A4,Electronics,4,12999,Refunded
+ORD-5948,C1228,2025-06-17,Office Chair,Furniture,5,8999,Completed
+ORD-5949,C1307,02/06/2025,Headphones,Electronics,3,3499,Refunded
+ORD-5950,C1369,2025-01-21,Monitor 27in,Electronics,1,18499,Failed
+ORD-5951,C1364,2025-05-30,Office Chair,Furniture,4,8999,Completed
+ORD-5952,C1124,2025-08-10,Office Chair,Furniture,5,8999,Completed
+ORD-5953,C1169,2025-07-02,Keyboard Mech,Electronics,3,4999,Completed
+ORD-5954,C1223,2025-09-07,Water Bottle,Stationery,2,799,Refunded
+ORD-5955,C1022,26/11/2025,Filing Cabinet,Furniture,5,11999,Completed
+ORD-5956,C1310,2025-01-21,Office Chair,Furniture,2,8999,Refunded
+ORD-5957,C1322,2025-01-14,Water Bottle,Stationery,5,0,Pending
+ORD-5958,C1015,2025-05-10,Laptop Pro 14,Electronics,3,64999,Failed
+ORD-5959,C1167,2025-05-15,Notebook Pack,Stationery,2,499,Pending
+ORD-5960,C1165,30/03/2025,Desk Lamp,Furniture,5,1499,Completed
+ORD-5961,C1117,2025-02-16,Notebook Pack,Stationery,3,499,Failed
+ORD-5962,C1104,2025-06-29,Filing Cabinet,Furniture,4,11999,Refunded
+ORD-5963,C1058,2025-09-17,Notebook Pack,Stationery,2,499,Failed
+ORD-5964,C1039,03/11/2025,Headphones,Electronics,5,3499,Refunded
+ORD-5965,C1204,2025-05-31,Keyboard Mech,Electronics,2,4999,Completed
+ORD-5966,C1281,2025-01-14,Notebook Pack,Stationery,2,499,Pending
+ORD-5967,C9249,2025-11-10,Desk Lamp,Furniture,2,1499,Refunded
+ORD-5968,C1212,2025-07-24,Printer A4,Electronics,5,12999,Refunded
+ORD-5969,C1190,2025-05-01,Keyboard Mech,Electronics,3,4999,Failed
+ORD-5970,C1360,2025-03-07,Office Chair,Furniture,2,8999,Refunded
+ORD-5971,C1117,27/11/2025,Headphones,Electronics,3,3499,Pending
+ORD-5972,C1317,03/02/2025,Water Bottle,Stationery,3,799,Pending
+ORD-5973,C1178,2025-02-02,Laptop Pro 14,Electronics,5,64999,Completed
+ORD-5974,C1015,10/03/2025,Keyboard Mech,Electronics,5,4999,Pending
+ORD-5975,C1170,18/09/2025,Water Bottle,Stationery,3,799,Pending
+ORD-5976,C1028,2025-03-03,Headphones,Electronics,5,999999,Completed
+ORD-5977,C1376,02/04/2025,Filing Cabinet,Furniture,1,11999,Completed
+ORD-5978,C1207,18/07/2025,Water Bottle,Stationery,1,799,Refunded
+ORD-5979,C1160,2025-05-10,Water Bottle,Stationery,2,799,Pending
+ORD-5980,C1332,2025-02-18,Keyboard Mech,Electronics,4,4999,Completed
+ORD-5981,C1192,,Filing Cabinet,Furniture,1,11999,Completed
+ORD-5982,C1289,2026-12-16,Laptop Pro 14,Electronics,3,999999,Pending
+ORD-5983,C1177,2025-03-21,Filing Cabinet,Furniture,4,11999,Pending
+ORD-5984,C9039,03/03/2025,Water Bottle,Stationery,2,799,Failed
+ORD-5985,C1266,2025-04-09,Keyboard Mech,Electronics,1,4999,Failed
+ORD-5986,C1060,2026-12-20,Water Bottle,Stationery,5,799,Failed
+ORD-5987,C1207,2027-02-01,Monitor 27in,Electronics,2,18499,Refunded
+ORD-5988,C1336,2025-10-22,Filing Cabinet,Furniture,1,11999,Refunded
+ORD-5989,C1391,2025-08-07,Headphones,Electronics,2,3499,Refunded
+ORD-5990,C1248,2025-05-28,Office Chair,Furniture,-2,8999,Completed
+ORD-5991,C1301,2025-03-30,Headphones,Electronics,1,3499,Completed
+ORD-5992,C1097,2025-08-11,Headphones,Electronics,1,3499,Pending
+ORD-5993,C1110,2025-04-24,Headphones,Electronics,3,3499,Completed
+ORD-5994,C1008,01/03/2025,Desk Lamp,Furniture,4,1499,Completed
+ORD-5995,C1117,2025-01-23,Desk Lamp,Furniture,3,1499,Pending
+ORD-5996,C1293,2025-06-08,Filing Cabinet,Furniture,3,11999,Failed
+ORD-5997,C1143,2025-09-07,Printer A4,Electronics,1,12999,Completed
+ORD-5998,C1340,2025-02-28,Printer A4,Electronics,1,12999,Refunded
+ORD-5999,C1379,2025-07-23,Office Chair,Furniture,2,8999,Failed
+ORD-6000,C1203,2025-02-14,Keyboard Mech,Electronics,5,4999,Refunded
+ORD-6001,C1056,31-02-2025,Desk Lamp,Furniture,2,0,Refunded
+ORD-6002,C1124,2025-03-15,Monitor 27in,Electronics,1,18499,Completed
+ORD-6003,C1023,24/06/2025,Headphones,Electronics,2,3499,Failed
+ORD-6004,C1029,2025-05-30,Monitor 27in,Electronics,3,18499,Pending
+ORD-6005,C1013,2026-12-20,Monitor 27in,Electronics,2,18499,Failed
+ORD-6006,C1030,2027-01-07,Headphones,Electronics,2,3499,Completed
+ORD-6007,C1020,2025-04-30,Filing Cabinet,Furniture,2,11999,Completed
+ORD-6008,C1062,2025-01-19,Filing Cabinet,Furniture,1,11999,Completed
+ORD-6009,C1145,2025-05-02,Laptop Pro 14,Electronics,4,64999,Failed
+ORD-6010,C1233,2025-03-15,Notebook Pack,Stationery,4,499,Pending
+ORD-6011,C1011,2025-01-22,Printer A4,Electronics,3,12999,Pending
+ORD-6012,C1208,2025-08-20,Printer A4,Electronics,2,12999,Refunded
+ORD-6013,C1069,2025-04-22,Water Bottle,Stationery,3,799,Pending
+ORD-6014,C1392,2025-06-07,Filing Cabinet,Furniture,3,11999,Pending
+ORD-6015,C1397,2025-04-13,Water Bottle,Stationery,1,799,Pending
+ORD-6016,C1013,2025-12-08,Printer A4,Electronics,5,12999,Pending
+ORD-6017,C1211,2025-03-08,Printer A4,Electronics,5,12999,Refunded
+ORD-6018,C1377,31-02-2025,Notebook Pack,Stationery,5,499,Completed
+ORD-6019,C1047,2025-04-14,Office Chair,Furniture,-2,8999,Pending
+ORD-6020,C1299,2025-06-23,Keyboard Mech,Electronics,1,4999,Failed
+ORD-6021,C1078,2025-11-13,Keyboard Mech,Electronics,1,4999,Refunded
+ORD-6022,C1076,2025-01-21,Keyboard Mech,Electronics,2,4999,Refunded
+ORD-6023,C1301,2025-08-14,Water Bottle,Stationery,4,799,Pending
+ORD-6024,C1291,13/02/2025,Water Bottle,Stationery,1,799,Completed
+ORD-6025,C1077,2025-12-09,Monitor 27in,Electronics,2,18499,Failed
+ORD-6026,C9912,2025-03-28,Keyboard Mech,Electronics,1,4999,Failed
+ORD-6027,C1013,2025-01-27,Desk Lamp,Furniture,5,1499,Failed
+ORD-6028,C1140,2025-08-23,Keyboard Mech,Electronics,4,4999,Failed
+ORD-6029,C9587,,Headphones,Electronics,1,3499,Refunded
+ORD-6030,C1139,20/09/2025,Desk Lamp,Furniture,4,999999,Refunded
+ORD-6031,C1134,2025-05-17,Printer A4,Electronics,3,12999,Refunded
+ORD-6032,C1012,2025-02-24,Office Chair,Furniture,3,8999,Pending
+ORD-6033,C1399,2025-01-07,Notebook Pack,Stationery,1,499,Failed
+ORD-6034,C1236,2025-12-07,Filing Cabinet,Furniture,1,11999,Completed
+ORD-6035,C1042,2025-02-16,Laptop Pro 14,Electronics,2,64999,Pending
+ORD-6036,C1321,2025-04-12,Desk Lamp,Furniture,1,1499,Refunded
+ORD-6037,C1304,2026-12-16,Filing Cabinet,Furniture,2,11999,Completed
+ORD-6038,C1278,2025-03-05,Office Chair,Furniture,2,8999,Completed
+ORD-6039,C1117,2025-10-31,Desk Lamp,Furniture,2,1499,Refunded
+ORD-6040,C1177,02/12/2025,Headphones,Electronics,3,3499,Failed
+ORD-6041,C1177,2027-01-22,Keyboard Mech,Electronics,2,4999,Refunded
+ORD-6042,C1164,2025-07-05,Office Chair,Furniture,99,8999,Completed
+ORD-6043,C1184,2025-09-13,Filing Cabinet,Furniture,3,11999,Refunded
+ORD-6044,C1301,2025-07-29,Notebook Pack,Stationery,5,499,Refunded
+ORD-6045,C1232,2025-07-17,Notebook Pack,Stationery,4,499,Completed
+ORD-6046,C1077,,Monitor 27in,Electronics,3,18499,Pending
+ORD-6047,C1009,2025-06-22,Monitor 27in,Electronics,5,18499,Refunded
+ORD-6048,C1282,2025-11-07,Printer A4,Electronics,2,12999,Refunded
+ORD-6049,C1181,2026-12-25,Printer A4,Electronics,2,12999,Refunded
+ORD-6050,C1254,07/01/2025,Filing Cabinet,Furniture,3,11999,Pending
+ORD-6051,C1063,2025-06-24,Notebook Pack,Stationery,3,499,Pending
+ORD-6052,C1229,2025-06-17,Notebook Pack,Stationery,5,499,Failed
+ORD-6053,C1170,2025-06-14,Water Bottle,Stationery,3,799,Pending
+ORD-6054,C1251,2025-06-10,Filing Cabinet,Furniture,5,11999,Completed
+ORD-6055,C1252,2025-05-17,Printer A4,Electronics,2,12999,Refunded
+ORD-6056,C1399,2025-11-21,Desk Lamp,Furniture,3,1499,Failed
+ORD-6057,C1164,2025-10-02,Filing Cabinet,Furniture,4,11999,Pending
+ORD-6058,C1377,2025-09-16,Filing Cabinet,Furniture,5,11999,Refunded
+ORD-6059,C9667,2025-08-04,Printer A4,Electronics,1,12999,Refunded
+ORD-6060,C1305,2025-05-21,Monitor 27in,Electronics,4,18499,Pending
+ORD-6061,C1166,2025-06-17,Filing Cabinet,Furniture,4,11999,Failed
+ORD-6062,C1014,2025-07-22,Monitor 27in,Electronics,3,18499,Completed
+ORD-6063,C1262,2025-03-09,Keyboard Mech,Electronics,3,4999,Completed
+ORD-6064,C1366,2025-07-02,Monitor 27in,Electronics,2,18499,Refunded
+ORD-6065,C1269,2025-03-21,Notebook Pack,Stationery,1,499,Completed
+ORD-6066,C1134,2027-01-17,Desk Lamp,Furniture,4,1499,Completed
+ORD-6067,C1389,2025-03-12,Laptop Pro 14,Electronics,2,64999,Failed
+ORD-6068,C1343,2025-02-04,Printer A4,Electronics,0,12999,Completed
+ORD-6069,C1042,2025-03-26,Desk Lamp,Furniture,2,999999,Pending
+ORD-6070,C1145,2025-07-18,Headphones,Electronics,1,3499,Pending
+ORD-6071,C1134,2025-08-20,Filing Cabinet,Furniture,3,11999,Refunded
+ORD-6072,C1055,2025-04-13,Desk Lamp,Furniture,2,1499,Failed
+ORD-6073,C1028,2025-05-10,Desk Lamp,Furniture,5,1499,Completed
+ORD-6074,C1171,2025-07-18,Keyboard Mech,Electronics,1,4999,Refunded
+ORD-6075,C1246,08/12/2025,Printer A4,Electronics,5,12999,Pending
+ORD-6076,C1318,,Office Chair,Furniture,5,-100,Failed
+ORD-6077,C1082,2025-11-27,Laptop Pro 14,Electronics,3,64999,Refunded
+ORD-6078,C1153,2025-06-04,Notebook Pack,Stationery,1,499,Refunded
+ORD-6079,C1350,2025-09-01,Desk Lamp,Furniture,1,1499,Completed
+ORD-6080,C1356,2025-10-16,Office Chair,Furniture,2,8999,Pending
+ORD-6081,C1020,2025-07-31,Desk Lamp,Furniture,1,1499,Completed
+ORD-6082,C1144,14/04/2025,Filing Cabinet,Furniture,1,11999,Completed
+ORD-6083,C1001,31-02-2025,Keyboard Mech,Electronics,2,4999,Refunded
+ORD-6084,C1381,2025-11-03,Headphones,Electronics,4,3499,Refunded
+ORD-6085,C1372,2025-11-24,Headphones,Electronics,2,3499,Pending
+ORD-6086,C1393,2025-09-11,Filing Cabinet,Furniture,4,11999,Refunded
+ORD-6087,C1071,2025-08-27,Notebook Pack,Stationery,4,499,Pending
+ORD-6088,C1321,20/11/2025,Laptop Pro 14,Electronics,3,64999,Pending
+ORD-6089,C1355,27/02/2025,Filing Cabinet,Furniture,2,11999,Completed
+ORD-6090,C1282,2025-04-27,Headphones,Electronics,1,3499,Failed
+ORD-6091,C1192,03/12/2025,Water Bottle,Stationery,1,799,Pending
+ORD-6092,C1055,21/03/2025,Filing Cabinet,Furniture,3,11999,Pending
+ORD-6093,C1037,2025-07-27,Laptop Pro 14,Electronics,5,64999,Pending
+ORD-6094,C9123,2025-12-15,Headphones,Electronics,1,3499,Failed
+ORD-6095,C9611,2025-07-18,Water Bottle,Stationery,1,799,Failed
+ORD-6096,C1315,2025-01-17,Printer A4,Electronics,5,12999,Failed
+ORD-6097,C1197,2025-08-05,Laptop Pro 14,Electronics,3,64999,Failed
+ORD-6098,C1389,2025-10-06,Water Bottle,Stationery,1,799,Pending
+ORD-6099,C1310,31-02-2025,Office Chair,Furniture,4,8999,Failed
+ORD-6100,C1006,2025-12-12,Headphones,Electronics,4,3499,Refunded
+ORD-6101,C1290,2025-12-01,Office Chair,Furniture,5,8999,Failed
+ORD-6102,C1232,2025-05-29,Filing Cabinet,Furniture,1,11999,Refunded
+ORD-6103,C1247,,Office Chair,Furniture,2,8999,Pending
+ORD-6104,C1350,16/08/2025,Printer A4,Electronics,1,12999,Completed
+ORD-6105,C1310,2025-07-07,Office Chair,Furniture,2,8999,Refunded
+ORD-6106,C1279,2025-05-23,Laptop Pro 14,Electronics,5,64999,Refunded
+ORD-6107,C1341,05/05/2025,Office Chair,Furniture,1,8999,Pending
+ORD-6108,C1341,2025-10-07,Office Chair,Furniture,1,8999,Failed
+ORD-6109,C1299,2025-04-29,Water Bottle,Stationery,1,799,Failed
+ORD-6110,C1007,2025-10-27,Monitor 27in,Electronics,-2,18499,Failed
+ORD-6111,C1110,2025-09-03,Monitor 27in,Electronics,3,18499,Pending
+ORD-6112,C1037,2025-09-19,Printer A4,Electronics,5,12999,Completed
+ORD-6113,C1085,2025-11-17,Water Bottle,Stationery,5,799,Pending
+ORD-6114,C1165,,Keyboard Mech,Electronics,4,4999,Failed
+ORD-6115,C1384,18/09/2025,Printer A4,Electronics,4,12999,Pending
+ORD-6116,C1039,31-02-2025,Desk Lamp,Furniture,5,1499,Completed
+ORD-6117,C1396,2025-07-21,Headphones,Electronics,1,3499,Failed
+ORD-6118,C1241,2025-10-29,Keyboard Mech,Electronics,5,4999,Pending
+ORD-6119,C1176,2025-02-02,Water Bottle,Stationery,3,799,Failed
+ORD-6120,C1166,28/06/2025,Keyboard Mech,Electronics,3,4999,Pending
+ORD-6121,C1307,10/11/2025,Notebook Pack,Stationery,5,499,Pending
+ORD-6122,C1278,2025-08-25,Keyboard Mech,Electronics,2,4999,Pending
+ORD-6123,C1325,28/11/2025,Office Chair,Furniture,3,8999,Failed
+ORD-6124,C1291,2025-05-11,Desk Lamp,Furniture,4,1499,Failed
+ORD-6125,C1002,11/05/2025,Office Chair,Furniture,4,8999,Refunded
+ORD-6126,C1216,2027-01-01,Headphones,Electronics,5,3499,Refunded
+ORD-6127,C1062,2025-01-28,Filing Cabinet,Furniture,1,11999,Completed
+ORD-6128,C1050,2025-04-15,Keyboard Mech,Electronics,1,4999,Completed
+ORD-6129,C1142,2025-04-23,Laptop Pro 14,Electronics,1,64999,Failed
+ORD-6130,C1284,29/03/2025,Headphones,Electronics,3,3499,Refunded
+ORD-6131,C1047,19/05/2025,Desk Lamp,Furniture,5,1499,Completed
+ORD-6132,C1236,2025-04-23,Office Chair,Furniture,2,8999,Completed
+ORD-6133,C1198,2025-02-11,Desk Lamp,Furniture,3,1499,Refunded
+ORD-6134,C1315,,Water Bottle,Stationery,2,799,Failed
+ORD-6135,C1176,2025-11-12,Desk Lamp,Furniture,4,1499,Refunded
+ORD-6136,C1308,2025-03-28,Filing Cabinet,Furniture,2,11999,Pending
+ORD-6137,C1367,04/11/2025,Desk Lamp,Furniture,3,1499,Completed
+ORD-6138,C1366,2025-06-26,Filing Cabinet,Furniture,2,11999,Completed
+ORD-6139,C1046,2025-05-18,Water Bottle,Stationery,4,799,Failed
+ORD-6140,C1331,11/04/2025,Water Bottle,Stationery,2,799,Refunded
+ORD-6141,C1082,2025-01-26,Notebook Pack,Stationery,1,499,Failed
+ORD-6142,C1143,2025-07-29,Water Bottle,Stationery,2,799,Completed
+ORD-6143,C1380,05/08/2025,Desk Lamp,Furniture,1,1499,Pending
+ORD-6144,C1396,2025-04-02,Laptop Pro 14,Electronics,2,64999,Refunded
+ORD-6145,C1096,,Headphones,Electronics,3,3499,Pending
+ORD-6146,C1030,2025-08-29,Keyboard Mech,Electronics,5,4999,Pending
+ORD-6147,C1143,2025-02-26,Desk Lamp,Furniture,5,1499,Pending
+ORD-6148,C1001,2025-09-08,Filing Cabinet,Furniture,1,11999,Refunded
+ORD-6149,C1239,2025-07-01,Headphones,Electronics,5,3499,Refunded
+ORD-6150,C1256,31-02-2025,Keyboard Mech,Electronics,5,4999,Completed
+ORD-6151,C1212,2025-01-13,Filing Cabinet,Furniture,3,11999,Pending
+ORD-6152,C1076,2025-03-13,Laptop Pro 14,Electronics,2,64999,Failed
+ORD-6153,C1225,2025-08-27,Printer A4,Electronics,2,12999,Pending
+ORD-6154,C1075,2025-06-01,Water Bottle,Stationery,2,799,Failed
+ORD-6155,C1040,2025-09-20,Water Bottle,Stationery,4,799,Completed
+ORD-6156,C1260,2025-03-16,Water Bottle,Stationery,1,799,Failed
+ORD-6157,C9413,2025-11-10,Laptop Pro 14,Electronics,1,64999,Failed
+ORD-6158,C1064,2025-08-10,Keyboard Mech,Electronics,3,4999,Completed
+ORD-6159,C1079,2025-12-05,Headphones,Electronics,5,3499,Failed
+ORD-6160,C1316,2025-01-22,Monitor 27in,Electronics,2,18499,Completed
+ORD-6161,C1078,2025-04-18,Monitor 27in,Electronics,2,18499,Completed
+ORD-6162,C1034,26/03/2025,Monitor 27in,Electronics,1,18499,Refunded
+ORD-6163,C1176,29/08/2025,Office Chair,Furniture,1,8999,Failed
+ORD-6164,C1380,2025-09-27,Filing Cabinet,Furniture,5,11999,Failed
+ORD-6165,C1140,13/09/2025,Filing Cabinet,Furniture,2,0,Refunded
+ORD-6166,C1055,23/04/2025,Laptop Pro 14,Electronics,5,64999,Pending
+ORD-6167,C1259,2025-08-03,Water Bottle,Stationery,2,799,Failed
+ORD-6168,C1340,2025-01-30,Office Chair,Furniture,2,8999,Refunded
+ORD-6169,C1061,09/09/2025,Monitor 27in,Electronics,4,0,Refunded
+ORD-6170,C1147,2025-06-22,Filing Cabinet,Furniture,2,11999,Failed
+ORD-6171,C1043,,Filing Cabinet,Furniture,4,11999,Refunded
+ORD-6172,C1358,2025-01-02,Water Bottle,Stationery,1,799,Completed
+ORD-6173,C1352,2025-12-08,Monitor 27in,Electronics,3,18499,Completed
+ORD-6174,C1043,2025-04-09,Monitor 27in,Electronics,3,999999,Refunded
+ORD-6175,C1270,2025-03-12,Water Bottle,Stationery,1,799,Failed
+ORD-6176,C1353,2025-06-23,Monitor 27in,Electronics,5,18499,Refunded
+ORD-6177,C1335,2025-05-01,Water Bottle,Stationery,3,799,Failed
+ORD-6178,C9060,2025-03-02,Notebook Pack,Stationery,2,499,Refunded
+ORD-6179,C1171,2025-09-04,Monitor 27in,Electronics,2,18499,Completed
+ORD-6180,C1243,2025-07-20,Headphones,Electronics,5,3499,Completed
+ORD-6181,C1200,04/12/2025,Laptop Pro 14,Electronics,1,64999,Failed
+ORD-6182,C1363,18/10/2025,Water Bottle,Stationery,2,799,Pending
+ORD-6183,C1250,22/01/2025,Laptop Pro 14,Electronics,2,64999,Pending
+ORD-6184,C1104,2025-01-05,Headphones,Electronics,5,3499,Failed
+ORD-6185,C1396,2025-04-19,Filing Cabinet,Furniture,3,11999,Failed
+ORD-6186,C1314,2025-01-21,Headphones,Electronics,4,3499,Failed
+ORD-6187,C1209,2025-02-02,Headphones,Electronics,4,3499,Refunded
+ORD-6188,C1303,30/11/2025,Water Bottle,Stationery,5,799,Pending
+ORD-6189,C1021,2025-05-03,Filing Cabinet,Furniture,3,-100,Refunded
+ORD-6190,C1280,,Laptop Pro 14,Electronics,1,64999,Failed
+ORD-6191,C1274,01/03/2025,Filing Cabinet,Furniture,1,11999,Refunded
+ORD-6192,C1008,2025-11-28,Headphones,Electronics,3,3499,Refunded
+ORD-6193,C1133,2025-05-12,Laptop Pro 14,Electronics,1,64999,Refunded
+ORD-6194,C1148,2025-10-08,Desk Lamp,Furniture,2,1499,Completed
+ORD-6195,C1034,19/05/2025,Monitor 27in,Electronics,1,-100,Completed
+ORD-6196,C1400,2025-09-04,Water Bottle,Stationery,3,799,Failed
+ORD-6197,C1199,2025-05-09,Office Chair,Furniture,3,8999,Completed
+ORD-6198,C1354,2025-11-20,Office Chair,Furniture,2,8999,Failed
+ORD-6199,C1207,2025-11-23,Printer A4,Electronics,4,12999,Completed
+ORD-6200,C1165,2025-01-22,Desk Lamp,Furniture,4,1499,Pending
+ORD-5008,C1150,2025-02-24,Laptop Pro 14,Electronics,3,64999,Pending
+ORD-6170,C1147,2025-06-22,Filing Cabinet,Furniture,2,11999,Failed
+ORD-5728,C1071,2025-11-17,Headphones,Electronics,3,3499,Completed
+ORD-5036,C1374,2025-01-06,Monitor 27in,Electronics,3,18499,Pending
+ORD-5763,C1186,09/02/2025,Desk Lamp,Furniture,4,1499,Refunded
+ORD-5694,C1011,2025-04-23,Office Chair,Furniture,3,8999,Pending
+ORD-5852,C1233,2025-01-21,Desk Lamp,Furniture,5,1499,Refunded
+ORD-5016,C1364,2025-09-03,Monitor 27in,Electronics,5,18499,Refunded
+ORD-5646,C1380,2025-04-25,Water Bottle,Stationery,4,799,Failed
+ORD-5950,C1369,2025-01-21,Monitor 27in,Electronics,1,18499,Failed
+ORD-5175,C1166,2025-06-20,Keyboard Mech,Electronics,1,4999,Completed
+ORD-5275,C1143,2025-08-17,Filing Cabinet,Furniture,5,11999,Completed
+ORD-5197,C1395,2025-11-27,Office Chair,Furniture,5,8999,Completed
+ORD-6067,C1389,2025-03-12,Laptop Pro 14,Electronics,2,64999,Failed
+ORD-6150,C1256,31-02-2025,Keyboard Mech,Electronics,5,4999,Completed
+ORD-5239,C1085,2025-01-21,Monitor 27in,Electronics,4,18499,Refunded
+ORD-5279,C1074,26/09/2025,Printer A4,Electronics,2,12999,Completed
+ORD-5970,C1360,2025-03-07,Office Chair,Furniture,2,8999,Refunded
+ORD-6013,C1069,2025-04-22,Water Bottle,Stationery,3,799,Pending
+ORD-6134,C1315,,Water Bottle,Stationery,2,799,Failed
+ORD-6130,C1284,29/03/2025,Headphones,Electronics,3,3499,Refunded
+ORD-5698,C1178,13/09/2025,Filing Cabinet,Furniture,1,11999,Pending
+ORD-5246,C1060,2025-08-16,Headphones,Electronics,2,999999,Failed
+ORD-5067,C1075,2025-02-15,Monitor 27in,Electronics,4,-100,Pending
+ORD-5650,C1163,2025-02-20,Monitor 27in,Electronics,4,18499,Pending
