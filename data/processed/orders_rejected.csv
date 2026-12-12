@@ -69,7 +69,6 @@ ORD-5313,C1183,2026-12-20,Notebook Pack,Stationery,4,499,Pending,future_order_da
 ORD-5448,C1223,2026-12-14,Monitor 27in,Electronics,5,18499,Pending,future_order_date
 ORD-5467,C1269,2027-07-01,Printer A4,Electronics,3,12999,Completed,future_order_date
 ORD-5521,C1393,2026-12-26,Office Chair,Furniture,3,8999,Refunded,future_order_date
-ORD-5574,C1262,2026-12-12,Desk Lamp,Furniture,2,1499,Failed,future_order_date
 ORD-5649,C1330,2027-02-02,Desk Lamp,Furniture,5,1499,Refunded,future_order_date
 ORD-5684,C1221,2026-12-22,Notebook Pack,Stationery,4,499,Failed,future_order_date
 ORD-5825,C1342,2027-01-26,Headphones,Electronics,1,3499,Pending,future_order_date
