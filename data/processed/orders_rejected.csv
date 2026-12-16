@@ -73,12 +73,10 @@ ORD-5684,C1221,2026-12-22,Notebook Pack,Stationery,4,499,Failed,future_order_dat
 ORD-5825,C1342,2027-01-26,Headphones,Electronics,1,3499,Pending,future_order_date
 ORD-5906,C1193,2026-12-26,Water Bottle,Stationery,2,799,Failed,future_order_date
 ORD-5909,C1072,2027-01-24,Headphones,Electronics,5,3499,Failed,future_order_date
-ORD-5982,C1289,2026-12-16,Laptop Pro 14,Electronics,3,999999,Pending,future_order_date
 ORD-5986,C1060,2026-12-20,Water Bottle,Stationery,5,799,Failed,future_order_date
 ORD-5987,C1207,2027-01-02,Monitor 27in,Electronics,2,18499,Refunded,future_order_date
 ORD-6005,C1013,2026-12-20,Monitor 27in,Electronics,2,18499,Failed,future_order_date
 ORD-6006,C1030,2027-07-01,Headphones,Electronics,2,3499,Completed,future_order_date
-ORD-6037,C1304,2026-12-16,Filing Cabinet,Furniture,2,11999,Completed,future_order_date
 ORD-6041,C1177,2027-01-22,Keyboard Mech,Electronics,2,4999,Refunded,future_order_date
 ORD-6049,C1181,2026-12-25,Printer A4,Electronics,2,12999,Refunded,future_order_date
 ORD-6066,C1134,2027-01-17,Desk Lamp,Furniture,4,1499,Completed,future_order_date
@@ -156,6 +154,7 @@ ORD-5929,C1209,2025-03-11,Notebook Pack,Stationery,1,-100,Pending,invalid_unit_p
 ORD-5931,C1241,2025-06-15,Monitor 27in,Electronics,5,0,Failed,invalid_unit_price
 ORD-5957,C1322,2025-01-14,Water Bottle,Stationery,5,0,Pending,invalid_unit_price
 ORD-5976,C1028,2025-03-03,Headphones,Electronics,5,999999,Completed,invalid_unit_price
+ORD-5982,C1289,2026-12-16,Laptop Pro 14,Electronics,3,999999,Pending,invalid_unit_price
 ORD-6030,C1139,2025-09-20,Desk Lamp,Furniture,4,999999,Refunded,invalid_unit_price
 ORD-6069,C1042,2025-03-26,Desk Lamp,Furniture,2,999999,Pending,invalid_unit_price
 ORD-6165,C1140,2025-09-13,Filing Cabinet,Furniture,2,0,Refunded,invalid_unit_price
