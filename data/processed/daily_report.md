@@ -10,7 +10,7 @@ sources, 186 anomalies were flagged, 64 of them high severity.
 
 - customers: quality 97.6/100 (412 in, 374 clean)
 - orders: quality 96.0/100 (1225 in, 1037 clean)
-- payments: quality 95.5/100 (910 in, 749 clean)
+- payments: quality 95.5/100 (910 in, 750 clean)
 Top anomaly types: orphan_order (44), duplicate_key (42), orphan_customer (36)
 Revenue in rejected order rows: ~₹3,067,896 (needs review before it is written off)
 

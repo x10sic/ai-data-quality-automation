@@ -58,7 +58,6 @@ PAY-8284,ORD-6150,2027-01-31,24995.0,NetBanking,Refunded,future_payment_date
 PAY-8325,ORD-5520,2027-01-19,38997.0,Card,Refunded,future_payment_date
 PAY-8403,ORD-6166,2027-01-30,324995.0,UPI,Refunded,future_payment_date
 PAY-8479,ORD-6029,2026-12-26,3499.0,Wallet,Completed,future_payment_date
-PAY-8572,ORD-5970,2026-12-18,17998.0,UPI,Refunded,future_payment_date
 PAY-8605,ORD-5734,2027-06-01,499.0,NetBanking,Refunded,future_payment_date
 PAY-8791,ORD-5815,2027-06-01,499.0,Wallet,Pending,future_payment_date
 PAY-8796,ORD-5413,2027-01-30,890901.0,UPI,Refunded,future_payment_date
