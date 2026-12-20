@@ -265,6 +265,7 @@ ORD-5308,C1176,2025-01-10,Keyboard Mech,Electronics,4,4999,Completed,19996
 ORD-5310,C1221,2025-07-09,Headphones,Electronics,3,3499,Refunded,10497
 ORD-5311,C1081,2025-11-09,Headphones,Electronics,5,3499,Refunded,17495
 ORD-5312,C9046,2025-07-07,Filing Cabinet,Furniture,3,11999,Completed,35997
+ORD-5313,C1183,2026-12-20,Notebook Pack,Stationery,4,499,Pending,1996
 ORD-5314,C1034,2025-03-28,Desk Lamp,Furniture,3,1499,Failed,4497
 ORD-5315,C1264,2025-08-29,Laptop Pro 14,Electronics,4,64999,Failed,259996
 ORD-5316,C1251,2025-06-22,Printer A4,Electronics,5,12999,Failed,64995
@@ -856,6 +857,7 @@ ORD-5980,C1332,2025-02-18,Keyboard Mech,Electronics,4,4999,Completed,19996
 ORD-5983,C1177,2025-03-21,Filing Cabinet,Furniture,4,11999,Pending,47996
 ORD-5984,C9039,2025-03-03,Water Bottle,Stationery,2,799,Failed,1598
 ORD-5985,C1266,2025-09-04,Keyboard Mech,Electronics,1,4999,Failed,4999
+ORD-5986,C1060,2026-12-20,Water Bottle,Stationery,5,799,Failed,3995
 ORD-5988,C1336,2025-10-22,Filing Cabinet,Furniture,1,11999,Refunded,11999
 ORD-5989,C1391,2025-07-08,Headphones,Electronics,2,3499,Refunded,6998
 ORD-5991,C1301,2025-03-30,Headphones,Electronics,1,3499,Completed,3499
@@ -871,6 +873,7 @@ ORD-6000,C1203,2025-02-14,Keyboard Mech,Electronics,5,4999,Refunded,24995
 ORD-6002,C1124,2025-03-15,Monitor 27in,Electronics,1,18499,Completed,18499
 ORD-6003,C1023,2025-06-24,Headphones,Electronics,2,3499,Failed,6998
 ORD-6004,C1029,2025-05-30,Monitor 27in,Electronics,3,18499,Pending,55497
+ORD-6005,C1013,2026-12-20,Monitor 27in,Electronics,2,18499,Failed,36998
 ORD-6007,C1020,2025-04-30,Filing Cabinet,Furniture,2,11999,Completed,23998
 ORD-6008,C1062,2025-01-19,Filing Cabinet,Furniture,1,11999,Completed,11999
 ORD-6009,C1145,2025-02-05,Laptop Pro 14,Electronics,4,64999,Failed,259996
