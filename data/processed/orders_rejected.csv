@@ -73,7 +73,6 @@ ORD-5909,C1072,2027-01-24,Headphones,Electronics,5,3499,Failed,future_order_date
 ORD-5987,C1207,2027-01-02,Monitor 27in,Electronics,2,18499,Refunded,future_order_date
 ORD-6006,C1030,2027-07-01,Headphones,Electronics,2,3499,Completed,future_order_date
 ORD-6041,C1177,2027-01-22,Keyboard Mech,Electronics,2,4999,Refunded,future_order_date
-ORD-6049,C1181,2026-12-25,Printer A4,Electronics,2,12999,Refunded,future_order_date
 ORD-6066,C1134,2027-01-17,Desk Lamp,Furniture,4,1499,Completed,future_order_date
 ORD-6126,C1216,2027-01-01,Headphones,Electronics,5,3499,Refunded,future_order_date
 ORD-5032,C1045,2025-09-05,Office Chair,Furniture,99,8999,Pending,invalid_quantity
