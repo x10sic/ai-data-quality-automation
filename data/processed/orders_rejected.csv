@@ -65,10 +65,8 @@ ORD-5260,C1332,2027-01-19,Water Bottle,Stationery,5,799,Pending,future_order_dat
 ORD-5262,C1217,2026-12-27,Notebook Pack,Stationery,3,499,Refunded,future_order_date
 ORD-5276,C1310,2027-01-16,Headphones,Electronics,4,3499,Failed,future_order_date
 ORD-5467,C1269,2027-07-01,Printer A4,Electronics,3,12999,Completed,future_order_date
-ORD-5521,C1393,2026-12-26,Office Chair,Furniture,3,8999,Refunded,future_order_date
 ORD-5649,C1330,2027-02-02,Desk Lamp,Furniture,5,1499,Refunded,future_order_date
 ORD-5825,C1342,2027-01-26,Headphones,Electronics,1,3499,Pending,future_order_date
-ORD-5906,C1193,2026-12-26,Water Bottle,Stationery,2,799,Failed,future_order_date
 ORD-5909,C1072,2027-01-24,Headphones,Electronics,5,3499,Failed,future_order_date
 ORD-5987,C1207,2027-01-02,Monitor 27in,Electronics,2,18499,Refunded,future_order_date
 ORD-6006,C1030,2027-07-01,Headphones,Electronics,2,3499,Completed,future_order_date

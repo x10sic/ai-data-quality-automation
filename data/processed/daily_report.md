@@ -9,10 +9,10 @@ Payments is the weakest at 95.5/100. Across all
 sources, 187 anomalies were flagged, 65 of them high severity.
 
 - customers: quality 97.6/100 (412 in, 374 clean)
-- orders: quality 96.1/100 (1225 in, 1043 clean)
-- payments: quality 95.5/100 (910 in, 750 clean)
+- orders: quality 96.1/100 (1225 in, 1045 clean)
+- payments: quality 95.5/100 (910 in, 751 clean)
 Top anomaly types: orphan_order (44), duplicate_key (42), orphan_customer (36)
-Revenue in rejected order rows: ~₹2,995,416 (needs review before it is written off)
+Revenue in rejected order rows: ~₹2,966,821 (needs review before it is written off)
 
 ## What it means
 
