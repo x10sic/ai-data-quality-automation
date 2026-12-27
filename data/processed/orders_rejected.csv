@@ -62,7 +62,6 @@ ORD-5117,C1123,2027-08-01,Laptop Pro 14,Electronics,5,64999,Refunded,future_orde
 ORD-5131,C1196,2027-01-23,Filing Cabinet,Furniture,3,11999,Failed,future_order_date
 ORD-5259,C1346,2026-12-29,Filing Cabinet,Furniture,3,11999,Failed,future_order_date
 ORD-5260,C1332,2027-01-19,Water Bottle,Stationery,5,799,Pending,future_order_date
-ORD-5262,C1217,2026-12-27,Notebook Pack,Stationery,3,499,Refunded,future_order_date
 ORD-5276,C1310,2027-01-16,Headphones,Electronics,4,3499,Failed,future_order_date
 ORD-5467,C1269,2027-07-01,Printer A4,Electronics,3,12999,Completed,future_order_date
 ORD-5649,C1330,2027-02-02,Desk Lamp,Furniture,5,1499,Refunded,future_order_date
