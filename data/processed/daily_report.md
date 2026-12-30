@@ -8,7 +8,7 @@ Customers is the cleanest source at 97.7/100, while
 Payments is the weakest at 95.5/100. Across all
 sources, 187 anomalies were flagged, 65 of them high severity.
 
-- customers: quality 97.7/100 (412 in, 375 clean)
+- customers: quality 97.7/100 (412 in, 376 clean)
 - orders: quality 96.2/100 (1225 in, 1047 clean)
 - payments: quality 95.5/100 (910 in, 751 clean)
 Top anomaly types: orphan_order (44), duplicate_key (42), orphan_customer (36)
