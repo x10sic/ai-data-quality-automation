@@ -11,7 +11,6 @@ C1389,Nisha Sharma,nisha.sharma@example.com,,West,Enterprise,unparseable_signup_
 C1395,Sana Sharma,sana.sharma@example.com,,East,Enterprise,unparseable_signup_date
 C1396,Isha Patel,isha.patel@example.com,,South,Online,unparseable_signup_date
 C1400,Rohan Joshi,rohan.joshi@example.com,,South,Enterprise,unparseable_signup_date
-C1009,Kavya Sharma,kavya.sharma@example.com,2027-01-02,East,Wholesale,future_signup_date
 C1379,Nisha Reddy,nisha.reddy@example.com,2027-01-14,Central,Retail,future_signup_date
 C1001,Dev Patel,,2023-07-29,North,Enterprise,missing_email
 C1014,Rohan Das,,2025-10-22,North,Online,missing_email
